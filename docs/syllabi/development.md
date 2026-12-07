@@ -2,9 +2,9 @@
 
 [Training index](../TRAINING_INDEX.md)
 
-Start by writing Python a teammate can read and change. Then see how those same ideas help
-when you add a feature to the team's labeling app and build a small service for it. You'll
-also practice asking the coding assistant for help and checking its work.
+Start by writing Python a teammate can read and change. Then use the same ideas to add a new
+way to mark objects in pictures and build a small service the app can call for help. You'll also
+practice asking the coding assistant for help and checking its work.
 
 ## Topics and local reading
 

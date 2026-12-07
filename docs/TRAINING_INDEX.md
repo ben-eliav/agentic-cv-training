@@ -2,10 +2,10 @@
 
 [Start here](training/START_HERE.md) · [Practical work and exercise index](training/EXERCISE_INDEX.md) · [Chapter index](reading/index.md)
 
-Once your [workspace is ready](../labs/research/00-installations.md), start with Development.
-Each syllabus gives you the topics, readings, videos, exercises and ideas to discuss with your
-mentor. The stages build on each other. For example, you'll measure in Machine Learning whether
-the image changes you made in Computer Vision helped.
+New to the repo? [Set up a place to work](../labs/research/00-installations.md), then start with
+Development. Each syllabus tells you what you'll learn, what to try and what to discuss with
+your mentor. You'll build on earlier work as you go. In Machine Learning, for example, you'll
+measure whether the image changes you made in Computer Vision helped.
 
 <a name="study-and-viewing"></a>
 

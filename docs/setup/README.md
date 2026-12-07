@@ -1,9 +1,10 @@
 # Environment and setup
 
-Getting set up for the first time? Start with the [workspace checklist](../../labs/research/00-installations.md). If you’re stuck or need something for an exercise, choose the guide below.
+Getting set up for the first time? The [workspace checklist](../../labs/research/00-installations.md)
+explains where you'll work and what to install first. If you're blocked, start with what you need below.
 
-- [Internal setup guide](GETTING_STARTED_INTERNAL.md) for connecting VS Code to your devbox, installing OMP on day one, and preparing for Development.
-- [Research environment handoff](RESEARCH_ENVIRONMENT.md) to see what your mentor needs to provide so you can run the exercises.
-- [Network readiness](NETWORK_SETUP.md) and [preflight](PREFLIGHT.md) to check a connection or work out why a local command fails.
-- [Offline installation and asset preparation](OFFLINE_SETUP.md) for Python, model bundles and detector assets.
-- [Local ResearchLab demo](../reference/BASELINE.md) for local rehearsal and the [dataset catalog](../reference/DATASETS.md) for approved assignment inputs.
+- [Connect your editor and install the coding assistant](GETTING_STARTED_INTERNAL.md) to get ready for Development.
+- [See what to ask your mentor for](RESEARCH_ENVIRONMENT.md) if you need access, a project checkout or an example to try.
+- [Troubleshoot a connection](NETWORK_SETUP.md) or [check whether your workspace is ready](PREFLIGHT.md).
+- [Prepare software and model files for offline work](OFFLINE_SETUP.md).
+- [Rehearse with the local demo](../reference/BASELINE.md) or [find the data for your assignment](../reference/DATASETS.md).
