@@ -1,6 +1,6 @@
 ---
 name: address-pr-review
-description: Address feedback on an existing pull request in this repository. Use when asked to fix, answer, or follow up on submitted reviews, file and line comments, or PR conversation comments. Find the same issue elsewhere in the repo, make focused commits, and reply to each comment with the relevant commit links.
+description: Address feedback on an existing pull request in this repository. Use when asked to fix, answer, or follow up on submitted reviews, file and line comments, or PR conversation comments. Find the same issue elsewhere in the repo, make focused commits, and reply to comments that still need an answer with the relevant commit links.
 ---
 
 # Address PR Review
@@ -17,8 +17,8 @@ description: Address feedback on an existing pull request in this repository. Us
 2. Make small commits organized by concern so a reviewer can inspect each change by itself. Group comments that need the same fix. Follow an explicit request for a different commit count.
 3. Run checks that exercise the changed behavior and inspect the final diff. Push to the existing PR's head branch without rewriting its history. Check that the intended commits are visible on the PR before posting replies.
 
-## Answer every comment on GitHub
+## Reply to comments that still need an answer
 
-1. Reply in each file or line thread. For a follow-up in a thread, reply there and link to that specific comment if GitHub only allows replies to the thread's first comment. For a submitted review body or a PR conversation comment, post a conversation reply that links to the original.
+1. Skip comments marked `Answered by Codex` or with an equivalent agent sign-off, and comments that already have a reply with such a marker. Check each comment individually so a new follow-up remains eligible. Reply to eligible file and line comments in their threads. For a follow-up in a thread, reply there and link to that specific comment if GitHub only allows replies to the thread's first comment. For a submitted review body or a PR conversation comment, post a conversation reply that links to the original.
 2. Say what changed and where else you applied the fix. Link the relevant abbreviated commit hash to its full commit URL. If the comment asks a question, answer it directly. If something remains open, explain what you verified and what is still needed. End each reply with **Answered by Codex**, including when posting through the user's account.
-3. Re-read the PR discussion to verify that every item on the checklist has a visible answer. Before retrying a failed post, check whether GitHub already received it. Leave thread resolution and merging to the reviewer unless the user requests them.
+3. Re-read the PR discussion to verify that every checklist item that needed a reply has a visible answer. Before retrying a failed post, check whether GitHub already received it. Leave thread resolution and merging to the reviewer unless the user requests them.
