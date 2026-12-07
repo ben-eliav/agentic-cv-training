@@ -1,6 +1,6 @@
 # Trees, forests, AdaBoost, gradient boosting and model combination
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Suppose a detector has proposed many vehicle boxes. For each box you have a score, an estimated size and a label saying whether the box is correct. A decision tree learns a sequence of questions about those features. Combining several trees can change the stability and errors of the resulting predictions. Start with one split so that the combination has something concrete to build on.
 
@@ -120,6 +120,8 @@ Compare wall time and memory under your data size and hardware, using consistent
 Hard voting combines class decisions; soft voting averages scores/probabilities whose interpretation and calibration need attention. Blending fits a combination on a held-out subset. Stacking learns a meta-model from out-of-fold base-model predictions so it sees predictions made without training on those same targets. Training a meta-model on in-sample base predictions encourages it to trust overfit behavior. Group boundaries apply to the folds of every layer.
 
 Measure the cost of the whole ensemble, including all feature extractors, preprocessing, model loads and output merging. A second model is worthwhile only if its gain at the relevant operating point justifies the latency, memory and maintenance. In detection rescoring, distinguish changing scores from adding proposals: a rescorer cannot recover an object absent from the frozen detector's candidate set.
+
+<a name="start-with-a-case"></a>
 
 ## What an ensemble can learn from disagreement
 

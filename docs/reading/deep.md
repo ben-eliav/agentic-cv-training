@@ -1,8 +1,8 @@
 # 4 · Deep learning, open models and video
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
-**Reading is for you; page completion is optional.** If you can explain the concepts and answer the mentor's questions yourself, that is enough. Use these pages and the course videos to deepen understanding during the exercises with your approved agent. [Learning route and manual-work boundaries](index.md).
+**Reading is for you; page completion is optional.** If you can explain the concepts and answer the mentor's questions yourself, that is enough. Use these pages and the course videos to deepen understanding during the exercises with your approved agent. [Learning route and manual-work boundaries](chapter-index.md).
 
 <details>
 <summary>On this page</summary>
@@ -42,13 +42,7 @@ Recommended first-pass study: 16–26 active hours; viewing/reflection: 18–28 
 
 ## Practical work
 
-- [Cloud segmentation proposal](../../labs/research/04-clouds.md)
-
-- [Ordinary-camera video](../../labs/research/05-video.md)
-
-- [RabbitMQ/SAM3 and detector training](../../labs/research/05b-rabbitmq-sam3-detector.md)
-
-- [Operational handover](../../labs/research/06-handover.md)
+Follow the [current syllabus assignment sequence](../syllabi/deep.md#practical-work).
 
 Read selectively before and during implementation; discuss hypotheses with your agent, verify one counterexample and explain the evidence yourself. The manual Python capstone and first SAM2 service retain their existing manual rules.
 

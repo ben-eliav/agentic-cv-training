@@ -1,6 +1,6 @@
 # 3D vision, depth, reconstruction and learned scene representations
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A camera records where a point appears in its image, and several points at different distances can appear in the same place. A second viewpoint can supply information about distance. To understand when it helps, start with the geometry of projecting a 3D point into each camera.
 
@@ -65,6 +65,8 @@ For a rectified stereo pair, depth is focal length in pixels times camera separa
 If the second match is off by one pixel, the 40-meter estimate can jump to 30 or 60 meters. The same one-pixel error matters less at larger disparities. This makes distant geometry sensitive to matching error, especially on repeated patterns or surfaces with little texture. Mark uncertain or unmatched regions when you show the result.
 
 A monocular network can learn depth-related priors from data, but the image alone does not uniquely determine metric depth in every scene. A model may infer typical object size or camera height and fail when those priors change. Relative depth ordering and metric depth are different targets. Aligning predictions to ground truth with a fitted scale/shift changes what the metric claims; declare that protocol. Evaluate boundaries, reflective surfaces, occlusions and depth ranges rather than one global mean.
+
+<a name="start-with-a-case"></a>
 
 ## How a small disparity error changes depth
 

@@ -1,6 +1,7 @@
 # Development in a research monorepo
 
-Full theory and original course links: [Development syllabus](../syllabi/development.md).
+[Development syllabus](../syllabi/development.md) · [Workspace setup](../../labs/research/00-installations.md) · [Manual Python](../../labs/research/01-python-manual.md) · [Labeling](../../labs/research/01-polygons.md) · [First SAM2 service](../../labs/research/01b-sam2-service.md)
+
 This short lesson supplements that route; reading completion is optional when understanding is demonstrated.
 
 Read Python functions, imports, exceptions, context managers, iterators, mutation and classes.
@@ -27,7 +28,28 @@ Keep context bounded, verify installed APIs and read the semantic diff yourself.
 Submit one reviewable change with reproducible commands, commit, input ID and observed output.
 An initial green smoke suite is a baseline, not proof of scientific correctness. Do not turn
 service failures into plausible empty results. Distinguish observed code, executed paths, inferred
-requirements and unverified integration. See [ENGINEERING.md](../ENGINEERING.md) and [AGENT_WORK.md](../AGENT_WORK.md) for deeper examples.
+requirements and unverified integration. See [ENGINEERING.md](../reference/ENGINEERING.md) and [AGENT_WORK.md](../reference/AGENT_WORK.md) for deeper examples.
 
 Self-check: predict a join with duplicate keys, explain a mutated view, and trace a request through
 its actual boundaries. Use the agent to learn the concept, then explain a new input without it.
+
+## Writing code someone else can read
+
+Start with Robert “Uncle Bob” Martin's Clean Code videos,
+[lesson 1](https://www.youtube.com/watch?v=7EmboKQH8lM) and
+[lesson 2](https://www.youtube.com/watch?v=2a_ytyt9sf8). Then try these ideas in your panda renderer.
+
+- **Naming.** A reader seeing `parse_shape` for the first time can guess what it does. Give
+  inputs names that say what they mean or which units they use, such as `radius_px`.
+- **Magic strings.** A literal like `"circle"` is part of the input format. If several modules
+  repeat it, put that rule in the parser so fixing or extending it has one obvious home.
+- **Single responsibility and modularity.** Give parsing, geometry and drawing different jobs.
+  If the input format changes, you should be able to see where to make the change and test that
+  part on its own.
+- **Design patterns.** A pattern is a reusable way to organize code for a recurring problem.
+  If you keep adding shapes and the selection code gets hard to follow, a lookup from shape names
+  to drawing functions can give you one place to extend it. The
+  [design patterns playground](../playgrounds/design-patterns.html) has more examples.
+
+Ask someone to skim a function and tell you what it does. If you have to explain three unrelated
+jobs before they can follow it, see if you can split it or give it a better name.

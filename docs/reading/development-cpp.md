@@ -1,6 +1,6 @@
 # Archived edge route: C/C++, ownership, builds and binary networks
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A program reads an image into memory and hands the image buffer to another part of the code. Someone must decide when that memory can be released. In C++, ownership and lifetime make this decision visible. The same edge-computing setting also makes builds, dependencies and representation costs worth inspecting.
 
@@ -52,6 +52,8 @@ Copying an owning raw pointer without a policy can lead to double deletion. The 
 A decoder allocates a buffer and returns it to a caller. The caller hands a read-only view to a feature extractor. If the extractor uses the view only during that call, the caller can retain ownership. If the extractor queues asynchronous work and keeps the view, the buffer must stay alive until that work finishes. A view that still contains an address does not prove that the underlying object is available.
 
 One design transfers exclusive ownership to the queued work. Another makes a copy, which can be reasonable when the data is small. Shared ownership can work if several consumers genuinely need independent lifetimes, at the cost of less obvious release timing. Pick a representation that expresses which component can keep the data and for how long. The right question to ask at review is when the memory can be released, and what proves every consumer is finished.
+
+<a name="start-with-a-case"></a>
 
 ## Copying an address does not copy ownership
 

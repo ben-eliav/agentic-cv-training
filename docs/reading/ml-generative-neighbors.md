@@ -1,6 +1,6 @@
 # Naive Bayes, Gaussian discriminants, KNN and kernels
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Suppose a vehicle record contains a measured size and a few shape features, and we want to assign it a class. We could model what measurements each class tends to produce, look up nearby labelled examples or learn a boundary between classes. These approaches answer the same prediction question using different information from the training data. Review features, labels and fitting in the foundations chapter if those terms are new. [ML foundations](ml-foundations.md)
 
@@ -48,6 +48,8 @@ Compute scores in log space: $\log P(y)+\sum_j\log P(x_j\mid y)$. Smoothing prev
 Suppose one in four vehicles in the training sample is a truck. Three out of four trucks have a “large” feature, compared with one out of four cars. For a vehicle observed to be large, multiply each class prior by the likelihood of that feature. The truck weight is 0.25 × 0.75 and the car weight is 0.75 × 0.25. Both equal 0.1875, so after normalization the truck probability is 0.5.
 
 Copy the feature into a second column and a Naive Bayes model can multiply by the same likelihood a second time. The weights become 0.25 × 0.75² and 0.75 × 0.25². Normalizing now gives a truck probability of 0.75. The observation did not change. The model treated the two columns as separate pieces of evidence, which shows why its class decisions and the calibration of its probabilities deserve separate checks.
+
+<a name="start-with-a-case"></a>
 
 ## What happens when the same evidence appears twice
 

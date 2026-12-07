@@ -1,6 +1,6 @@
 # Signals, filters, edges and Fourier analysis
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A camera turns a scene into a grid of pixel values. A bright spot on a dark patch may come from a real detail or from noise. A filter changes a pixel using other pixels around it, so the rule that combines them determines which details survive.
 
@@ -46,6 +46,8 @@ Take a one-dimensional row of intensities `[0, 0, 9, 0, 0]`. A three-position av
 Now replace the row by a step, such as `[0, 0, 9, 9, 9]`. At the transition, an averaging window contains both dark and bright samples, so the edge gets less sharp. Inside a constant region the average preserves the original value as long as the weights sum to one and the window stays inside that region. Near the image boundary the padding convention decides what samples the filter sees.
 
 For an LPR crop, evaluate the impact on the recognizer as well as the filtered pixels. Smoothing may make a noisy background more stable and also erase a narrow stroke. An edge detector applied after smoothing inherits both changes.
+
+<a name="start-with-a-case"></a>
 
 ## Smoothing a plate changes the evidence
 

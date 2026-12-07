@@ -1,13 +1,28 @@
-"""Publish GitHub-readable mirrors of the offline HTML reading shelf."""
+"""Publish the syllabus-backed chapter index and GitHub-readable reading mirrors."""
 
 import argparse
 import re
+from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
+from check_course_links import heading_slug
+
 ROOT = Path(__file__).resolve().parents[1]
 READING = ROOT / 'docs' / 'reading'
+SYLLABI = ROOT / 'docs' / 'syllabi'
+CHAPTER_INDEX = 'chapter-index'
+STAGES = (
+    ('development', 'Development'),
+    ('cv', 'Computer Vision'),
+    ('ml', 'Machine Learning'),
+    ('deep', 'Deep Learning'),
+)
+CHAPTER_LINK = re.compile(r'\[([^\]]+)\]\(\.\./reading/([a-z0-9-]+)\.md\)')
+INDEX_CONTENT = re.compile(
+    r'(?<=<!-- chapters:start -->\n).*?(?=\n<!-- chapters:end -->)', re.DOTALL
+)
 
 
 class Node:
@@ -110,7 +125,11 @@ def render(node):
     if tag in {'script', 'style', 'nav'}:
         return ''
     if tag in {'h1', 'h2', 'h3', 'h4'}:
-        return '\n\n' + '#' * int(tag[1]) + ' ' + content.strip() + '\n\n'
+        anchor = node.attrs.get('id')
+        alias = ''
+        if anchor and anchor != heading_slug(content):
+            alias = f'<a name="{escape(anchor, quote=True)}"></a>\n\n'
+        return '\n\n' + alias + '#' * int(tag[1]) + ' ' + content.strip() + '\n\n'
     if tag == 'details':
         summary = next((c for c in node.children if isinstance(c, Node) and c.tag == 'summary'), None)
         label = ''.join(render(c) for c in summary.children) if summary else 'More'
@@ -156,15 +175,54 @@ def render(node):
     return content
 
 
-def convert(path):
+def chapter_index(source):
+    sections = []
+    for slug, title in STAGES:
+        syllabus = SYLLABI / f'{slug}.md'
+        reading = syllabus.read_text().partition('## Topics and local reading\n')[2]
+        table = reading.partition('\n## ')[0]
+        rows = []
+        for row in table.splitlines():
+            if not row.startswith('|'):
+                continue
+            _, topic, reading_cell, *_ = row.split('|')
+            topic = topic.strip()
+            if topic == 'Topic' or reading_cell.strip().startswith('---'):
+                continue
+            links = CHAPTER_LINK.findall(reading_cell)
+            if not links:
+                raise ValueError(f'{syllabus.name}: no local chapter linked for {topic}')
+            chapters = ' · '.join(
+                f'<a href="{chapter}.html">{escape(label)}</a>' for label, chapter in links
+            )
+            rows.append(f'<tr><td>{escape(topic)}</td><td>{chapters}</td></tr>')
+        if not rows:
+            raise ValueError(f'{syllabus.name}: no topics and local reading table')
+        sections.extend([
+            f'<h2>{title}</h2>',
+            f'<p><a href="../syllabi/{slug}.md">{title} syllabus</a></p>',
+            '<table>',
+            '<thead><tr><th scope="col">Topic</th><th scope="col">Chapters</th></tr></thead>',
+            '<tbody>',
+            *rows,
+            '</tbody>',
+            '</table>',
+        ])
+    updated, count = INDEX_CONTENT.subn(lambda _: '\n'.join(sections), source)
+    if count != 1:
+        raise ValueError(f'{CHAPTER_INDEX}.html must contain one chapter index block')
+    return updated
+
+
+def convert(path, source):
     document = Document()
-    document.feed(path.read_text())
+    document.feed(source)
     nodes = list(walk(document.root))
     title = next(n for n in nodes if n.tag == 'h1')
     main = next(n for n in nodes if n.tag == 'main')
     links = []
-    if path.stem != 'index':
-        links.append('[Chapter index](index.md)')
+    if path.stem != CHAPTER_INDEX:
+        links.append(f'[Chapter index]({CHAPTER_INDEX}.md)')
     if path.stem != 'sources':
         links.append('[Source coverage](sources.md)')
     body = render(title) + '\n' + ' · '.join(links) + '\n\n' + render(main)
@@ -177,16 +235,32 @@ def main():
     args = parser.parse_args()
     stale = []
     for path in sorted(READING.glob('*.html')):
+        if path.name == 'index.html':
+            # The old URLs have their own short forwarding pages.
+            continue
+        source = path.read_text()
+        if path.stem == CHAPTER_INDEX:
+            updated = chapter_index(source)
+            if updated != source:
+                if args.check:
+                    stale.append(str(path.relative_to(ROOT)))
+                else:
+                    path.write_text(updated)
+            source = updated
         target = path.with_suffix('.md')
-        content = convert(path)
+        content = convert(path, source)
         if args.check:
             if not target.exists() or target.read_text() != content:
                 stale.append(str(target.relative_to(ROOT)))
         else:
             target.write_text(content)
     if stale:
-        raise SystemExit('Regenerate reading Markdown: python tools/render_reading_markdown.py\n' + '\n'.join(stale))
-    print('GitHub reading mirrors verified.' if args.check else 'GitHub reading mirrors generated.')
+        raise SystemExit(
+            'Regenerate the chapter index and reading mirrors: '
+            'python tools/render_reading_markdown.py\n' + '\n'.join(stale)
+        )
+    action = 'verified' if args.check else 'generated'
+    print(f'Chapter index and reading mirrors {action}.')
 
 
 if __name__ == '__main__':

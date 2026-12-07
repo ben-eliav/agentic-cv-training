@@ -1,6 +1,6 @@
 # Vision Transformers: from image patches to features
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A Transformer encoder reads a sequence of vectors. An image is a grid of pixels. The key move in *An Image is Worth 16×16 Words* is to turn that grid into a manageable sequence while retaining enough information about where each piece came from. Start with a road image that contains a tiny car and follow it through the model.
 
@@ -18,6 +18,8 @@ Compare patch tokens with CNN grids in [Feature maps: what the backbone keeps](d
 - [What the paper tested](#what-the-paper-tested)
 
 </details>
+
+<a name="from-pixels-to-tokens"></a>
 
 ## From pixels to a sequence
 
@@ -55,6 +57,8 @@ Patch 4 becomes one position in the input sequence. The extra learned token mark
 ViT keeps the encoder idea. Self-attention exchanges information across patches, and the same feed-forward network within a block updates each token independently. The original ViT used pre-normalization and residual connections. A patch can combine evidence from another patch across the image. The class token reads the patch sequence through the same self-attention mechanism. There is no translation decoder or causal mask in this classifier, because the full image is available at once.
 
 The RGB patch projection takes the place of text token lookup. Position information remains necessary for spatial arrangement. A classification head takes the place of the vocabulary prediction layer. During supervised pretraining it learns to classify images. During transfer to another label set, the paper replaced the classifier and fine-tuned the model. At a higher input resolution, the patch grid changes and the original work interpolated the learned position embeddings over the new two-dimensional grid.
+
+<a name="why-patches"></a>
 
 ## Why not use a token for every pixel?
 

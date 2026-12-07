@@ -1,9 +1,11 @@
 # Remote Sensing and Computer Vision Onboarding
 
-Onboarding for research engineers working with satellite and airborne imagery and with ordinary-camera video.
+Welcome to the team! You'll learn how we turn satellite images, aerial photos and everyday video
+into things a computer can recognize and measure. You'll start with Python and work up to a
+project you can hand over to a teammate.
 
-- [Start here](docs/START_HERE.md) for setup and your first assignment.
-- [Training index](docs/TRAINING_INDEX.md) for Development, CV, ML and Deep Learning.
-- [Trainee guide](docs/TRAINEE_GUIDE.md) for assignments, time estimates and mentor sessions.
+- [Start here](docs/training/START_HERE.md) for your workspace, your first exercise and the path through onboarding.
+- [Training index](docs/TRAINING_INDEX.md) to see the four stages and open each syllabus.
+- [Practical work and exercise index](docs/training/EXERCISE_INDEX.md) for assignment order, what to hand in and time estimates.
 
-[Dataset catalog](docs/DATASETS.md) · [Internal environment](docs/RESEARCH_ENVIRONMENT.md) · [Local ResearchLab demo](docs/BASELINE.md)
+[For mentors](docs/mentor/CURRICULUM.md) · [Setup help](docs/setup/README.md) · [Technical reference](docs/reference/README.md)

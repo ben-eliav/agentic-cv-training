@@ -1,7 +1,7 @@
 # Skills and MCPs used by your actual team
 
 The course examples are not claims about your internal tools. Before the cohort starts, a mentor
-fills [templates/team-tool-inventory.csv](../templates/team-tool-inventory.csv) with at least two real skills and two available MCP tools
+fills [templates/team-tool-inventory.csv](../../templates/team-tool-inventory.csv) with at least two real skills and two available MCP tools
 (or explicitly marks an unavailable category). Record owner, triggers, permissions, inputs/outputs,
 versions, offline fallback and a known evaluation task. Use approved synthetic/declassified data.
 
@@ -15,12 +15,12 @@ globally unless the team wants that behavior. The examples are committed project
 A skill has name/description frontmatter and a task-specific procedure. Its metadata helps decide
 when to load it; references are loaded only when needed. Scripts can avoid repeated generation.
 Evaluate both a task that should trigger it and one that should not. A persuasive SKILL.md is not
-an evaluation. Use [the embedded practice map](SKILLS_STAGE0.md#required-practice-inside-existing-assignments) for the required evidence and negative case.
+an evaluation. Use [the embedded practice map](SKILLS_STAGE1.md#required-practice-inside-existing-assignments) for the required evidence and negative case.
 
 ## MCP server connection
 1. Install the pinned extra: `uv sync --extra dev --extra mcp --locked`.
 2. Run `uv run python tools/check_mcp.py` to verify real initialization, discovery and tool calls.
-3. Adapt [templates/mcp-config.example.json](../templates/mcp-config.example.json) to absolute paths and the client's supported config
+3. Adapt [templates/mcp-config.example.json](../../templates/mcp-config.example.json) to absolute paths and the client's supported config
    location/schema. The example is a common mcpServers shape, not a universal client config.
 4. Connect the server in the approved coding client, discover `list_samples`, request one train
    record, then try an invalid limit. Inspect bounded results and failures. Record actual tool calls.

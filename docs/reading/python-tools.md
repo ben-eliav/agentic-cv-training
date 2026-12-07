@@ -1,6 +1,6 @@
 # Types, decorators, concurrency and interactive experiments
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A script that processes one image is easy to follow. Once it runs thousands of jobs, it also needs a clear interface, a way to keep track of failures and a reason for any added concurrency. Start by describing what a function accepts and returns. Then consider which surrounding work can be shared, cached or run at the same time.
 
@@ -75,6 +75,8 @@ Run the same sensor-reading task using a direct function, a strategy or a pipeli
 Concurrency means tasks can make progress over overlapping time; parallelism means work executes simultaneously. In a standard GIL-enabled CPython build, multiple threads do not usually accelerate CPU-heavy Python bytecode. They can overlap blocking I/O. Native numerical code may release the GIL and run its own threads, so a Python thread benchmark does not characterize every NumPy workload. Separate processes have independent interpreters and can parallelize Python computation, but require startup, serialization and data-transfer costs.
 
 Compare a loop, map, a process pool and a thread pool on three workloads: squaring many numbers, a substantial numerical approximation, and reading/writing independent temporary files. Map alone is an iteration interface, not a promise of parallel execution. Make the jobs large enough to amortize scheduling costs; very small squares often run faster serially. Warm up where needed, repeat runs, check identical outputs and report workload size and worker count. Do not credit a faster function that did less work.
+
+<a name="start-with-a-case"></a>
 
 ## Choosing workers for the work you actually have
 

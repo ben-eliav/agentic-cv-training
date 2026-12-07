@@ -2,6 +2,10 @@
 
 [Training index](../TRAINING_INDEX.md)
 
+Follow an image or video through a neural network and see what the model learns.
+You'll try models on real examples, check what goes wrong and hand off a working result
+that a teammate can run.
+
 ## Topics and local reading
 
 | Topic | Reading in this repository | Apply and explain |
@@ -22,10 +26,12 @@
 ## Practical work
 
 - [YOLO11 oriented detection and experiments](../../labs/research/04-oriented-detection.md)
-- [Cloud segmentation proposal](../../labs/research/04-clouds.md)
-- [Ordinary-camera video](../../labs/research/05-video.md)
+- [Cloud segmentation research project](../../labs/research/04-clouds.md)
+- [Ordinary-camera video](../../labs/research/05-video.md), including the [open-model probe](../lessons/07-open-models.md#one-hour-intuition-probe-not-three-deployments) before the baseline
 - [RabbitMQ/SAM3 and detector training](../../labs/research/05b-rabbitmq-sam3-detector.md)
 - [Operational handover](../../labs/research/06-handover.md)
+
+Companion lessons: [Training and inference](../lessons/04-torch.md) · [Cloud segmentation](../lessons/05-clouds.md) · [Video](../lessons/06-video.md) · [Open models](../lessons/07-open-models.md).
 
 ## Viewing and study
 

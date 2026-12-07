@@ -1,6 +1,6 @@
 # Vector search, quantization, RAG and retrieval evaluation
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A user wants examples of trucks similar to the one in a selected crop. A model converts each crop to a vector. A search index then uses a distance rule to return nearby vectors. The model, the search implementation and the user’s idea of similarity can each affect the returned images.
 
@@ -48,6 +48,8 @@ For one query crop, suppose the exact nearest candidates are A, B and C. An appr
 Conversely, if A, B and C all match the snowy background instead of vehicle type, an exact index reproduces the wrong notion of similarity perfectly. Start with exact search on a small set, inspect retrieved images and define relevance independently of the embedding. Then change the approximation settings and measure what they cost in task quality, latency and memory.
 
 Metadata constraints can also change the eligible candidates. If a query asks for crops from a specific sensor, compare systems against an exact baseline over that same eligible collection. A filter applied after a very short candidate list can leave too few results even when valid matches exist elsewhere in the index.
+
+<a name="start-with-a-case"></a>
 
 ## A correct nearest-neighbour search can return irrelevant images
 

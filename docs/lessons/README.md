@@ -1,16 +1,14 @@
-# Local learning route
+# Practical lessons
 
-Start at [the four-part training index](../TRAINING_INDEX.md) for the full topic map, local HTML
-reading, original course videos and current exercises. Reading is a resource: a learner who can
-answer the mentor's questions and explain a new example can skip already understood pages.
-The short lessons below are practical supplements to that restored theory route.
+Pick the lesson for the exercise you're working on. These short lessons give you examples
+to try. The [training index](../TRAINING_INDEX.md) leads to the full syllabi and course videos.
 
-| Block | Local chapters |
+| Stage | Companion lessons |
 |---|---|
-| Development | [01-development](01-development.md); [ENGINEERING](../ENGINEERING.md); [AGENT_WORK](../AGENT_WORK.md); [TEAM_INTEGRATION](../TEAM_INTEGRATION.md) |
-| Classical CV | [02-classical-cv](02-classical-cv.md) |
-| Evaluation and ML | [03-metrics-ml](03-metrics-ml.md) |
-| DL and representation | [04-torch](04-torch.md); [05-clouds](05-clouds.md); [06-video](06-video.md); [07-open-models](07-open-models.md) |
+| Development | [Write readable code](01-development.md) · [Engineering practices](../reference/ENGINEERING.md) · [Work with a coding assistant](../reference/AGENT_WORK.md) · [Team tools](../reference/TEAM_INTEGRATION.md) |
+| Computer Vision | [Straighten and stitch images](02-classical-cv.md) |
+| Machine Learning | [Measure a change and check a model](03-metrics-ml.md) |
+| Deep Learning | [Train and run a model](04-torch.md) · [Find clouds in images](05-clouds.md) · [Work with video](06-video.md) · [Try open models](07-open-models.md) |
 
-Stage 0 additionally uses [SKILLS_STAGE0](../SKILLS_STAGE0.md). Research conversations use [RESEARCH_WITH_AGENTS](../RESEARCH_WITH_AGENTS.md).
-A chapter is a concise core, not a claim to reproduce a university course in a few pages.
+During Development, try the [Matt Pocock skills lab](../reference/SKILLS_STAGE1.md) to practice
+using your coding assistant. When you need help with an idea, see [how to learn with an assistant](../reference/RESEARCH_WITH_AGENTS.md#when-you-get-stuck).

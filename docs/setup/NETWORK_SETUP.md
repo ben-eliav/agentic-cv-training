@@ -19,9 +19,10 @@ and fallback for blocked items; do not publish internal addresses or secrets.
 | Data/weights | Manifests and approved LPR/tracklet/scoring/video resources |
 | Agent/MCP | Approved endpoint and observed success/error/fallback |
 
-Follow the [required setup order](GETTING_STARTED_INTERNAL.md#required-setup-order): VS Code,
-personal-pod connection, then OMP/local LLM, before skill activation. The mentor provides the
-internal OMP installation recipe and exact served model ID; no per-trainee model server is assumed.
+Install VS Code and OMP in [Stage 0](GETTING_STARTED_INTERNAL.md#stage-0-set-up-your-workspace).
+In [Development](GETTING_STARTED_INTERNAL.md#stage-1-prepare-for-development), connect OMP to the
+team's model before activating skills. Ask your team contact for the internal installation
+recipe and exact served model ID.
 
 Use uv for Python. The existing public ResearchLab lock is not the full Remote Sensing environment.
 `--offline` is a cache check, not an Artifactory connection fix. Transfer only missing items with

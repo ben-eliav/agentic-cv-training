@@ -1,6 +1,6 @@
 # Retained survey: GLMs, Gaussian processes, graphical models and other learning
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Suppose several functions explain the observations you collected. Their predictions may disagree where you have no data. A probabilistic model specifies how observations and unknown quantities relate, and an inference method uses that specification to update what you know. The examples below make different choices about the kind of quantity being predicted and how uncertainty is represented.
 
@@ -65,6 +65,8 @@ A Gaussian process describes a distribution over possible functions. One way to 
 Conditioning on the measurements changes the distribution at unobserved timestamps. You get a mean and uncertainty. Predictions near observations often have tighter intervals than those far away, given the same noise model and a kernel that relates nearby inputs. The interval depends on what you assumed about the process. It can look narrow and still miss an abrupt event that your chosen kernel treats as implausible.
 
 A Gaussian process defines a distribution over functions through a mean and covariance kernel. Finite collections of function values have a joint Gaussian distribution. In regression, conditioning on observed inputs/targets yields a predictive mean and uncertainty under the chosen kernel/noise model. Kernel length scale encodes smoothness and relevance assumptions. Standard exact inference can require cubic-time matrix factorization and quadratic storage in observation count; sparse/approximate methods change this tradeoff. A narrow posterior from a misspecified kernel is not a universal guarantee of confidence.
+
+<a name="start-with-a-case"></a>
 
 ## What a model assumes between observations
 

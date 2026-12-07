@@ -1,6 +1,6 @@
 # CLIP, VLMs, open-vocabulary detection and open-model use
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Suppose someone wants to search images using a phrase such as “red car near a roundabout.” A system may rank images by similarity to the phrase, answer a question about a selected image or return a region containing the object. These outputs require different evidence. Start with how an image and a phrase can be compared at all.
 
@@ -89,6 +89,8 @@ The matched pairs lie on the diagonal. At inference, the text encoder embeds pro
 </details>
 
 </details>
+
+<a name="start-with-a-case"></a>
 
 ## When the best text match names an absent object
 

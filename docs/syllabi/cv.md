@@ -2,6 +2,9 @@
 
 [Training index](../TRAINING_INDEX.md)
 
+Learn what you can do with an image before you train a model. You'll straighten a tilted
+license plate and stitch two aerial photos together, then explain what makes those steps fail.
+
 ## Topics and local reading
 
 | Topic | Reading in this repository | Apply and explain |
@@ -15,6 +18,8 @@
 ## Practical work
 
 - [LPR rectification and two-image stitching](../../labs/research/02-classical-cv.md)
+
+Companion lesson: [Classical CV lesson](../lessons/02-classical-cv.md).
 
 ## Viewing and study
 

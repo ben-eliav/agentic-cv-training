@@ -1,6 +1,6 @@
 # Autoencoders, VAEs, ELBO, GANs and diffusion
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A classifier can choose a label for an image. A generative model can produce or assign probability to possible observations, sometimes conditioned on an input. Think of an old photograph with a blurry region. There may be several plausible clear images behind the same observed pixels. That ambiguity makes it important to ask what the model learned to produce.
 
@@ -24,6 +24,8 @@ A classifier can choose a label for an image. A generative model can produce or 
 ## Learning to model observations
 
 A generative model describes or samples an observation distribution. Useful applications include conditional image synthesis, restoration, simulation and representation learning. Realistic images alone do not establish that the model learned the target distribution or preserved an input's identity. A generated detail is a model hypothesis, not a measurement recovered from the sensor.
+
+<a name="start-with-a-case"></a>
 
 ## A plausible reconstruction may still invent a letter
 

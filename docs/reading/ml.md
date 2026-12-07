@@ -1,8 +1,8 @@
 # 3 · Machine learning and evaluation
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
-**Reading is for you; page completion is optional.** If you can explain the concepts and answer the mentor's questions yourself, that is enough. Use these pages and the course videos to deepen understanding during the exercises with your approved agent. [Learning route and manual-work boundaries](index.md).
+**Reading is for you; page completion is optional.** If you can explain the concepts and answer the mentor's questions yourself, that is enough. Use these pages and the course videos to deepen understanding during the exercises with your approved agent. [Learning route and manual-work boundaries](chapter-index.md).
 
 <details>
 <summary>On this page</summary>
@@ -34,7 +34,7 @@ Recommended first-pass study: 14–22 active hours; viewing/reflection: 3–5 ac
 
 ## Practical work
 
-- [LPR evaluation, tracklets and rescoring](../../labs/research/03-evaluation-ml.md)
+Follow the [current syllabus assignment sequence](../syllabi/ml.md#practical-work).
 
 Read selectively before and during implementation; discuss hypotheses with your agent, verify one counterexample and explain the evidence yourself. The manual Python capstone and first SAM2 service retain their existing manual rules.
 

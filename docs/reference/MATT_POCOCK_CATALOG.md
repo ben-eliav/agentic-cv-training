@@ -3,7 +3,7 @@
 Source: [upstream README](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/README.md), revision `5beb35b040e3de97e54fa9e386d7e42d15c295c2`, inspected 24 October 2026.
 This catalog is for name/description exposure, not full-body reading or blanket installation.
 Descriptions below are upstream discovery metadata, not verified behavior. Read the applicable
-entry and relevant references only when selected in [the exposure mission](SKILLS_STAGE0.md).
+entry and relevant references only when selected in [the exposure mission](SKILLS_STAGE1.md).
 `user` means upstream disables automatic model invocation; client behavior must still be checked.
 Misc and in-progress entries are awareness only, not required installation or practice.
 
@@ -46,6 +46,6 @@ Misc and in-progress entries are awareness only, not required installation or pr
 | productivity | [teach](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/teach/SKILL.md) | user | Teach the user a new skill or concept, within this workspace. |
 | productivity | [to-questionnaire](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/to-questionnaire/SKILL.md) | user | Turn a decision you can't fully answer into a questionnaire for someone else to fill in. |
 | productivity | [wait-what](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/wait-what/SKILL.md) | user | Stop. That last message did not land: re-pitch it. |
-| productivity | [writing-for-agents](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/writing-for-agents/SKILL.md) | model/user | Writing documents for agents. Use when creating or editing skills, or modifying [AGENTS.md](../AGENTS.md) or CLAUDE.md. |
+| productivity | [writing-for-agents](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/productivity/writing-for-agents/SKILL.md) | model/user | Writing documents for agents. Use when creating or editing skills, or modifying [AGENTS.md](../../AGENTS.md) or CLAUDE.md. |
 
 [Deprecated entries and replacements](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/deprecated/README.md): the bucket is empty in this snapshot; upstream says removal changesets name replacements. Consult history for old names instead of inventing variants.
