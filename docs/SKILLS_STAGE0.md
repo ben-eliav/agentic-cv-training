@@ -30,10 +30,14 @@ review and research assignments; do not add another course or require reading ev
 | `ask-matt` (Ask Matt Pocock) | Route three scenarios to a suitable workflow; explain why a tiny fix does not need the largest flow. |
 | `grill-me`, `grill-with-docs`, `grilling` | Compare a standalone interview, a repo-aware interview with glossary/ADRs, and the reusable interview primitive. Try a bounded ambiguous request; distinguish facts to inspect from decisions to ask the human. |
 | `wayfinder` | Explain how a large uncertain project becomes linked decision tickets. Make a small decision map for the current assignment and explain when to stop mapping and create a buildable spec. No separate project is required. |
-| `to-spec`, `to-tickets`, `implement-spec` | Compare conversation-to-spec synthesis, decomposition into dependent vertical tickets, and execution of the ticket graph. Trace one requirement through all three artifacts. These are different stages, not interchangeable spec variants. |
-| `implement` | Implement one bounded ticket in the existing research assignment, using synthetic fixtures for checks. Explain test seams, feedback and completion evidence. Contrast with whole-spec orchestration in `implement-spec`. |
+| `to-spec` | Turn the decisions from the interview into agreed behavior, scope and acceptance checks. Write one requirement for reopening an edited rectangle after an app restart. |
+| `to-tickets` | Split the spec into small changes that can each be demonstrated. Link each ticket to the spec and mark which work blocks it. Older material calls this step `to-issues`. |
+| `implement` | Implement one agreed ticket from the labeling assignment. Show the bounded diff and a check that saves an edited rectangle, restarts the app and reloads the edit by ID. Use a small fixture for the regression test. |
+| `implement-spec` | Walk through the whole spec's tickets. Show which tickets can start before others finish, why export waits for saved edits, and how the work comes together on one integration branch. If OMP cannot run subagents, use `implement` one ticket at a time in dependency order. |
 | `code-review` | Pin a comparison commit and review requirements fidelity separately from coding standards. Check one plausible but unsupported finding against the actual diff and runtime path. A reviewer assertion is not evidence. |
 | `retro` | Use the completed session's trace to propose one environment improvement: navigation, a deterministic check or a justified standard. Verify what failed and avoid adding generic rules that would not prevent it. |
+| `teach` and a code walkthrough | Use `teach` to understand when a NumPy operation makes a copy. Ask the agent to explain the actual label-save path, then predict and check what happens on a new input. |
+| `writing-for-agents` | Draft an `AGENTS.md` instruction that tells the agent when to read the [data format guide](DATA_FORMATS.md) and which save-and-reload check to run. |
 
 Use the catalog links for exact pinned entry files. Current names are `ask-matt`, `implement`
 and `code-review`; do not invent an `implement-code-review` command. For older names/variants,
@@ -63,9 +67,10 @@ only actions authorized for the exercise. Unsupported tools/subagents must be re
 
 ## Teach-back and evidence
 
-Use 5 minutes for skill versus tool/package and invocation modes; 10 for the chosen workflow and
-its artifacts; 10 for an incorrect choice, unsupported claim or excessive grilling; 5 for source
-pin, activation evidence and a case where no skill is useful. Record the source revision, catalog
+Bring one requirement from the labeling assignment and trace it from the spec through the ticket
+and diff to the test result. Spend 5 minutes on skills, tools and invocation, 10 on the workflow
+and its artifacts, 10 on an incorrect choice or unsupported claim, and 5 on the pinned revision,
+activation evidence and when to proceed without a skill. Record the source revision, catalog
 orientation, selected full reads, loaded trace, sanitized artifacts and remaining blocked checks.
 
 ## Required practice inside existing assignments
