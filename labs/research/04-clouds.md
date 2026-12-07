@@ -1,13 +1,5 @@
 # Cloud segmentation research project
 
-[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/05-clouds.md) · Previous: [Oriented detection](04-oriented-detection.md) · Next: [Ordinary-camera video](05-video.md)
-
-## Start here
-
-Start with [the proposal](#1-prepare-and-present-your-proposal). Use approved imagery in
-your research workspace. The [worked example](../../docs/reference/WORKED_EXAMPLES.md#deep-learning-and-video)
-can help you think through the cost of a wrong mask.
-
 An object detector spends time processing parts of satellite images it cannot see through.
 Design a cloud segmentation system that helps decide where the detector should run. Start a new
 project from scratch. Your main deliverable is a research proposal you present to the team.
@@ -74,5 +66,4 @@ training time.
 
 [Cloud concepts](../../docs/lessons/05-clouds.md) ·
 [Segmentation heads](../../docs/reading/dl-segmentation-head.md) ·
-[Cloud data](../../docs/reference/DATASETS.md#cloud-segmentation) ·
-[Acquisition steps](../../docs/reference/DATASETS.md#acquire-a-working-subset)
+[Data acquisition](../../docs/DATASETS.md#cloud-segmentation)
