@@ -58,15 +58,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
+        with:
+          # The locked CPU PyTorch wheel does not support Python 3.14.
+          python-version: "3.12"
       - run: uv sync --locked --extra dev --extra detector
       - name: Prepare COCO8 images and the Ultralytics font
         env:
           YOLO_CONFIG_DIR: ${{ runner.temp }}/yolo-config
         run: |
-          mkdir -p "$YOLO_CONFIG_DIR"
+          # Ultralytics 8.3.203 appends this directory to YOLO_CONFIG_DIR.
+          font_dir="$YOLO_CONFIG_DIR/Ultralytics"
+          mkdir -p "$font_dir"
           curl --fail --location --retry 3 --retry-max-time 90 --max-time 120 \
             https://github.com/ultralytics/assets/releases/download/v0.0.0/Arial.ttf \
-            --output "$YOLO_CONFIG_DIR/Arial.ttf"
+            --output "$font_dir/Arial.ttf"
           curl --fail --location --retry 3 --retry-max-time 90 --max-time 120 \
             https://github.com/ultralytics/assets/releases/download/v0.0.0/coco8.zip \
             --output "$RUNNER_TEMP/coco8.zip"
