@@ -37,9 +37,10 @@ page aloud and revise the parts you wrote that you wouldn't say to a new teammat
 - Use [Start here](docs/training/START_HERE.md) as the single welcome and first-steps guide.
   Take the trainee from workspace setup through all four stages and the handover. Tell them
   where to find study materials, what they'll show their mentor and where to go for help.
-  Give each stage enough space for a new reader to understand why it matters and what comes
-  next. Use the [training index](docs/TRAINING_INDEX.md) for the course at a glance and the
-  individual syllabi for topics, reading, exercises, videos and mentor discussion.
+  Use a short overview paragraph per stage to connect the ideas the trainee will study to the
+  kind of work they'll do. Link to the [training index](docs/TRAINING_INDEX.md) for the course
+  at a glance, the syllabi for topics, reading, videos and mentor discussion, and the labs for
+  assignment walkthroughs.
 - Use the [exercise index](docs/training/EXERCISE_INDEX.md) for assignment order, deliverables
   and hours. Put commands, model names, data formats and acceptance checks in the exercise or
   reference that needs them. Describe the work in ordinary language on overview pages.
