@@ -27,6 +27,8 @@ you need clarification.
 As you implement, keep parsing, validation, geometry/data representation and drawing responsibilities
 clear. Prefer small, well-named units with explicit interfaces and useful errors. There is no need
 to introduce abstractions that do not help the exercise.
+See [Writing good code](../../docs/reading/good-code.md) for examples of what to put in an interface
+and how to test a boundary case.
 
 ## Submit and demonstrate
 

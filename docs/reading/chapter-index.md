@@ -15,6 +15,7 @@ assignments and course videos, see the [training index](../TRAINING_INDEX.md).
 | --- | --- |
 | Environment, Linux, Git and containers | [Linux, Git, containers and Python foundations](development-foundations.md) |
 | Python, modularity and data contracts | [Linux, Git, containers and Python foundations](development-foundations.md) · [NumPy, Pandas, data contracts and visual exploration](arrays-data.md) |
+| Readable code and verification | [Writing good code](good-code.md) |
 | Advanced Python and concurrency | [Types, decorators, concurrency and interactive experiments](python-tools.md) |
 | Services, HTTP, SQL and integration | [HTTP, SQL, services and application boundaries](development-interfaces.md) |
 | Agent workflows and evidence | [HTTP, SQL, services and application boundaries](development-interfaces.md) |
