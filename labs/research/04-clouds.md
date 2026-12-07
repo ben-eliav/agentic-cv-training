@@ -11,13 +11,14 @@ and bring the results back to the team.
 Bring a short deck or written proposal with the following sections. Make a recommendation and
 explain the evidence behind it.
 
-For product questions, treat your mentor as the product manager. In this role, your mentor
-decides what the system should do for its users and which tradeoffs to prioritize. When a
-requirement is unclear, such as whether thin cloud counts as cloud, bring the options, their
-benefits and drawbacks, and your recommendation. For example, including thin cloud could hide
-objects the detector could still see. Excluding it could spend compute on poor imagery. Your
-mentor may need you to surface these options before they can make the call. Record the decision
-and flag any assumptions still open when you present.
+A product manager (PM) sets priorities for users and makes decisions about how the system
+should behave. Your mentor plays that role in this exercise. Before choosing labels or a
+dataset, ask your mentor, “What should count as cloud when deciding where the detector runs?”
+Your mentor may be unfamiliar with the options or their effects. Bring example images,
+explain the benefits and drawbacks of each option, and recommend one. For thin cloud, masking
+it can save detector time on low-visibility regions but may also hide detectable objects.
+Keeping it can preserve those detections at the cost of more detector work. Ask your mentor
+which tradeoff to prioritize, record the decision, and flag any open assumptions when you present.
 
 | Section | What to show the team |
 | --- | --- |
@@ -41,16 +42,22 @@ with your mentor on the baseline, dataset, evaluation and what you will bring ba
 
 ## 3. Train, evaluate and present one baseline
 
+After the proposal review, complete one pass through the research loop with the baseline's
+published pipeline. Save model changes and tuning ideas for future experiments.
+
 1. **Choose the simplest suitable open-source model.** Use a model with published code for the
-   full training and evaluation pipeline. Reuse its visualization tools if it provides them.
+   full training and evaluation pipeline. Prefer an implementation that also includes
+   visualization tools when the options are otherwise comparable.
 2. **Train it on one real dataset you selected.** Keep training under 16 hours on one A100.
    You can use the full dataset if it fits the budget. Otherwise, choose a subset that fits.
-3. **Evaluate on held-out scenes.** Report the metrics from your proposal and show evaluation
-   plots, such as a precision–recall curve or performance by cloud coverage. Use image, label
-   and prediction overlays to explain false positives and false negatives and identify patterns.
-4. **Present the results to the team.** Use the plots and error analysis to propose what to
-   improve next. For each improvement, point to the evidence behind it and explain how you
-   would test whether it helps.
+3. **Evaluate on held-out scenes.** Plot the metrics from your proposal, such as a
+   precision–recall curve or performance by cloud coverage. Compare predictions with ground
+   truth using overlays. Show false positives that mask usable imagery and false negatives
+   that leave clouds unmasked, and look for recurring conditions in both.
+4. **Present the results to the team.** Show the evaluation plots and the false-positive and
+   false-negative analysis from this run. Use both to decide what to improve next. Point to
+   the plots and error examples that support your proposals, and say how you would measure
+   whether each follow-up experiment helped.
 
 Submit the revised proposal with review notes, your results, and steps for reproducing the run.
 Include the model code revision, dataset version and split IDs, configuration, and actual
