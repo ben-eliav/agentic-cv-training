@@ -5,7 +5,7 @@ the imagery assignments. Scene understanding uses ordinary ground, handheld or v
 it is not satellite video. Drone footage covers aerial detection and the separate airborne stitching task.
 
 This is a reference catalog, not another reading course or a requirement to download every source.
-Acquire and prepare one small subset per task. Reuse LPR data for evaluation and video data for handover.
+Start with a small subset per task. Reuse LPR data for evaluation and video data for handover.
 Official project/download entry points were checked on 23 October 2026. Archives, annotation files
 and internal availability have not been inspected here; suggested subset sizes are planning targets.
 
@@ -29,8 +29,8 @@ prepared sample later is useful, but does not establish that an internal data mo
 
 ## Acquire a working subset
 
-Data acquisition is part of the assignment. Follow the source's download/access instructions;
-use a small subset rather than the entire benchmark. A request form, account or manual annotation
+Data acquisition is part of the assignment. Follow the source's download/access instructions
+and your assignment's dataset scope. A request form, account or manual annotation
 step is work to plan, not a reason to replace the task with the procedural smoke fixture. If access
 cannot be obtained within the assignment's budget, agree on a suitable alternative with the mentor.
 Inside the closed network, use the owner's approved import procedure; internal connectivity and
@@ -140,8 +140,9 @@ claim about bus dimensions. Use the source's release-specific imagery/label term
 Dataset selection is part of the [cloud segmentation exercise](../labs/research/04-clouds.md).
 Compare candidates against the imagery, inputs and labels your proposal needs. Once you have a
 candidate you can access, record its release and usage terms, check the image and mask alignment,
-and keep scene, location and acquisition identifiers for grouped splits. Prepare a small real
-subset for exploratory analysis and for the piece you agree to implement after review.
+and keep scene, location and acquisition identifiers for grouped splits. Inspect a small real
+subset for exploratory analysis. You can train the baseline on the full dataset if it fits the
+exercise's compute budget. Otherwise, choose a subset that fits.
 
 ## Ordinary-camera video and handover
 
