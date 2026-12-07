@@ -11,7 +11,7 @@ dependencies = ["numpy>=2,<3", "pandas>=2.2,<4", "httpx>=0.27,<1", "tenacity>=9,
 dev = ["pytest>=8,<10", "ruff>=0.11,<1", "build>=1,<2"]
 torch = ["torch>=2.5,<3"]
 mcp = ["mcp==2.3.0"]
-detector = ["ultralytics==8.3.203", "torch==2.7.1", "torchvision==0.22.1"]
+detector = ["ultralytics>=8.3.129,<8.4", "torch==2.7.1", "torchvision==0.22.1"]
 components = ["opencv-python-headless>=4.10,<5", "onnxruntime>=1.20,<2", "httpx[socks]>=0.27,<1"]
 
 [project.scripts]
