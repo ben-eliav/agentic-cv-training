@@ -8,11 +8,11 @@ This page moved to [the current guide](training/TRAINEE_GUIDE.md).
 
 ## Total time and waiting
 
-[Open this section](training/TRAINEE_GUIDE.md#total-time-and-waiting).
+[Open this section](training/EXERCISE_INDEX.md#time-budget).
 
 ## Practical work — active hours, not elapsed runtime
 
-[Open the assignment hours](training/TRAINEE_GUIDE.md#practical-work--active-hours-not-elapsed-runtime).
+[Open the assignment hours](training/EXERCISE_INDEX.md#assignments-in-order).
 
 ## Study, lectures and viewing
 

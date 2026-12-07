@@ -4,7 +4,7 @@
 
 ## Trainee time budget
 
-Use the [trainee guide's assignment table](../training/TRAINEE_GUIDE.md#practical-work--active-hours-not-elapsed-runtime) for the complete assignment order and its [time budget](../training/TRAINEE_GUIDE.md#total-time-and-waiting) for scheduling. Count study, viewing, corrections and active work once each. Schedule around readiness and record unattended compute separately.
+Use the [exercise index](../training/EXERCISE_INDEX.md#assignments-in-order) for the complete assignment order and its [time budget](../training/EXERCISE_INDEX.md#time-budget) for scheduling. Count study, viewing, corrections and active work once each. Schedule around readiness and record unattended compute separately.
 
 ## Mentor availability
 
