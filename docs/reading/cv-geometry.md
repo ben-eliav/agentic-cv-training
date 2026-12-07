@@ -1,6 +1,6 @@
 # Hough voting, cameras, stereo and projective geometry
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Plate rectification](../../labs/research/02-classical-cv.md#task-1-rectify-a-plate-before-recognition).
 

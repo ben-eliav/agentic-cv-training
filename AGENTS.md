@@ -47,7 +47,7 @@ page aloud and revise the parts you wrote that you wouldn't say to a new teammat
   to the trainee's OpenShift devbox. Put Python, the model connection, skills practice and
   anything a mentor might ask the trainee to show in [Development](docs/syllabi/development.md)
   or the later stage where it is taught.
-- Update the reading lists in the syllabi and regenerate the [chapter index](docs/reading/index.md)
+- Update the reading lists in the syllabi and regenerate the [chapter index](docs/reading/chapter-index.md)
   with [the reading renderer](tools/render_reading_markdown.py). When an assignment moves, follow
   the links from README, Start Here, the relevant syllabus, the exercise index and the mentor
   pages. When a reviewer requests a file rename, check the actual path and its inbound links.

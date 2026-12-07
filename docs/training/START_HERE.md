@@ -58,7 +58,7 @@ do in order, what to hand in and how much time to allow for feedback and correct
 
 ## Learn as you go
 
-Use the [chapter index](../reading/index.md) and each syllabus's videos as you work. If you can
+Use the [chapter index](../reading/chapter-index.md) and each syllabus's videos as you work. If you can
 explain a topic and work through a fresh example, move on to something you haven't tried. When
 you're stuck, [ask the coding assistant to walk through an
 example](../reference/RESEARCH_WITH_AGENTS.md#when-you-get-stuck) and check the explanation

@@ -1,6 +1,6 @@
 # Training index
 
-[Start here](training/START_HERE.md) · [Practical work and exercise index](training/EXERCISE_INDEX.md) · [Chapter index](reading/index.md)
+[Start here](training/START_HERE.md) · [Practical work and exercise index](training/EXERCISE_INDEX.md) · [Chapter index](reading/chapter-index.md)
 
 New to the repo? [Set up a place to work](../labs/research/00-installations.md), then start with
 Development. Each syllabus tells you what you'll learn, what to try and what to discuss with

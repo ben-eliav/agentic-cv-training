@@ -1,6 +1,6 @@
 # Features, RANSAC, warping, optical flow and tracking
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Two-image stitching](../../labs/research/02-classical-cv.md#task-2-stitch-two-images-from-one-flight).
 

@@ -1,6 +1,6 @@
 # Theory, viewing and mentor conversations
 
-[Mentor planning](CURRICULUM.md) · [Training index](../TRAINING_INDEX.md) · [Chapter index](../reading/index.md)
+[Mentor planning](CURRICULUM.md) · [Training index](../TRAINING_INDEX.md) · [Chapter index](../reading/chapter-index.md)
 
 ## Learning policy
 

@@ -1,6 +1,6 @@
 # Detection heads: dense CNNs and DETR-style decoders
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Oriented detection](../../labs/research/04-oriented-detection.md).
 

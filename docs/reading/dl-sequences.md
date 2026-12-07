@@ -1,6 +1,6 @@
 # RNNs, LSTMs, temporal models and video understanding
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Ordinary-camera video](../../labs/research/05-video.md).
 

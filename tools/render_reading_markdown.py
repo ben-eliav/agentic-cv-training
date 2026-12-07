@@ -12,6 +12,7 @@ from check_course_links import heading_slug
 ROOT = Path(__file__).resolve().parents[1]
 READING = ROOT / 'docs' / 'reading'
 SYLLABI = ROOT / 'docs' / 'syllabi'
+CHAPTER_INDEX = 'chapter-index'
 STAGES = (
     ('development', 'Development'),
     ('cv', 'Computer Vision'),
@@ -209,7 +210,7 @@ def chapter_index(source):
         ])
     updated, count = INDEX_CONTENT.subn(lambda _: '\n'.join(sections), source)
     if count != 1:
-        raise ValueError('index.html must contain one chapter index block')
+        raise ValueError(f'{CHAPTER_INDEX}.html must contain one chapter index block')
     return updated
 
 
@@ -220,8 +221,8 @@ def convert(path, source):
     title = next(n for n in nodes if n.tag == 'h1')
     main = next(n for n in nodes if n.tag == 'main')
     links = []
-    if path.stem != 'index':
-        links.append('[Chapter index](index.md)')
+    if path.stem != CHAPTER_INDEX:
+        links.append(f'[Chapter index]({CHAPTER_INDEX}.md)')
     if path.stem != 'sources':
         links.append('[Source coverage](sources.md)')
     body = render(title) + '\n' + ' · '.join(links) + '\n\n' + render(main)
@@ -234,8 +235,11 @@ def main():
     args = parser.parse_args()
     stale = []
     for path in sorted(READING.glob('*.html')):
+        if path.name == 'index.html':
+            # The old URLs have their own short forwarding pages.
+            continue
         source = path.read_text()
-        if path.stem == 'index':
+        if path.stem == CHAPTER_INDEX:
             updated = chapter_index(source)
             if updated != source:
                 if args.check:

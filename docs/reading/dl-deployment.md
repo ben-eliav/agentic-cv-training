@@ -1,6 +1,6 @@
 # Transfer learning, LoRA, quantization, compilation and parallel execution
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Operational handover](../../labs/research/06-handover.md).
 

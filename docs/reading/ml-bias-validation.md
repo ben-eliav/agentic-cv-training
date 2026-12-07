@@ -1,6 +1,6 @@
 # Bias, variance, dataset shift and trustworthy validation
 
-[Chapter index](index.md) · [Source coverage](sources.md)
+[Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Evaluation and ML](../../labs/research/03-evaluation-ml.md).
 

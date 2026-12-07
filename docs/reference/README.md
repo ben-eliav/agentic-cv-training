@@ -10,4 +10,4 @@ Use this page when an exercise sends you looking for data, code examples, or a w
 | Find the data for an assignment and check its format | [Datasets by assignment](DATASETS.md) · [Data and artifact contracts](DATA_FORMATS.md) |
 | Build and check a change | [Engineering references](ENGINEERING.md) · [Worked examples](WORKED_EXAMPLES.md) · [Verification practice](PITFALLS.md) · [Validation scope](VALIDATION.md) |
 | Work with approved agents and tools | [Agent work](AGENT_WORK.md) · [Research with agents](RESEARCH_WITH_AGENTS.md) · [Matt Pocock skills lab](SKILLS_STAGE1.md) · [Skill catalog](MATT_POCOCK_CATALOG.md) · [Team skills and MCPs](TEAM_INTEGRATION.md) |
-| Study a concept or look up its source | [Chapter index](../reading/index.md) · [Practical lessons](../lessons/README.md) · [Playgrounds](../playgrounds/README.md) · [Source inventory](SOURCES.md) |
+| Study a concept or look up its source | [Chapter index](../reading/chapter-index.md) · [Practical lessons](../lessons/README.md) · [Playgrounds](../playgrounds/README.md) · [Source inventory](SOURCES.md) |
