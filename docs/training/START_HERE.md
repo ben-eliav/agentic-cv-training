@@ -26,64 +26,31 @@ functionality, modularity and [what all of those fancy words actually mean in
 practice](../lessons/01-development.md#writing-code-someone-else-can-read). And then you will
 draw pandas! so exciting! [Try the panda exercise.](../../labs/research/01-python-manual.md)
 
-Once you've shown your Python to your mentor, it's the coding assistant's turn. You'll
-[try the team's favorite ways of working with it](../reference/SKILLS_STAGE1.md). Ask it how
-it would test your code, then try one of its suggestions and see what it catches.
-
-Then you'll work on the app we use to mark things in images. Imagine trying to fit a box
-around a long object that's pointing diagonally across a photo. Rotate the box and it fits
-more closely. That helps when several objects are close together. You'll [give people a few
-more ways to draw around things](../../labs/research/01-polygons.md), then [put a model behind
-the app](../../labs/research/01b-sam2-service.md) so it can suggest an outline they can edit.
-You'll set up that first service yourself and follow a request from the picture to the saved
-outline. The [Development syllabus](../syllabi/development.md) has the full sequence.
+What happens when the code you wrote has to work with somebody else's? You'll learn how
+applications and services talk to each other, how to make changes you can test, and how to
+check a coding assistant's work. You'll put that into practice by extending a team app and
+building a service for it. See the [Development syllabus](../syllabi/development.md).
 
 ## 2 · Computer Vision
 
-Ever tried to read a license plate in a photo taken from the side? You can tilt your head,
-but the computer has to work with the picture it got. You'll look for the edges of the plate
-and [stretch it back into a rectangle](../../labs/research/02-classical-cv.md#task-1-rectify-a-plate-before-recognition).
-Save what the plate reader could read before you changed anything. We'll want that in a minute.
-
-Next, [make one picture out of two photos from the same flight](../../labs/research/02-classical-cv.md#task-2-stitch-two-images-from-one-flight).
-Pick a spot you can see in both photos. How would your code figure out that it's the same place
-when it looks a little different in each one? Bring a pair that lines up and a pair that gives
-you trouble. Being able to point at where it went wrong is part of the exercise. The [Computer
-Vision syllabus](../syllabi/cv.md) has the geometry, reading and videos for both jobs.
+What can a computer figure out from pixels? You'll study how filters reveal structure, how
+cameras turn a scene into an image, and how to recognize the same features from different
+viewpoints. You'll use those ideas to correct and align images and see where those methods
+break down. See the [Computer Vision syllabus](../syllabi/cv.md).
 
 ## 3 · Machine Learning
 
-Remember that plate you straightened? It looks better. Great. Can the reader actually get more
-plates right? [Put the two versions side by side](../../labs/research/03-evaluation-ml.md#task-1-did-plate-rectification-help)
-on the same fresh examples, including the awkward ones. If the original does better on a kind
-of image your change was meant to help, that's worth finding out now.
-
-Then you'll train two small models. One looks at a few frames of the same object and [decides
-whether it's moving](../../labs/research/03-evaluation-ml.md#task-2-classify-tracklet-motion).
-The other learns [when to trust a box the detector drew](../../labs/research/03-evaluation-ml.md#task-3-rescore-frozen-detections).
-Compare each model to a simpler approach and pick a mistake you'd want to show a teammate.
-What did the model see, and what did it miss? The [Machine Learning syllabus](../syllabi/ml.md)
-is where you'll find the tools for answering that fairly.
+How do you know a model has learned something it can use on new data? You'll study how models
+fit patterns in data, why they sometimes learn the wrong ones, and how to design a fair test.
+You'll train small models and run comparisons that show which approaches help and where they
+struggle. See the [Machine Learning syllabus](../syllabi/ml.md).
 
 ## 4 · Deep Learning
 
-Remember the diagonal boxes from Development? This time, [get a detector to draw those boxes
-for you](../../labs/research/04-oriented-detection.md). Try it on a crowded satellite image and
-see when the angle makes a difference. You'll also [propose a way to spot clouds in satellite
-images](../../labs/research/04-clouds.md). If a cloud covers half the picture, where would you
-ask the detector to look? The proposal is your chance to say how you'd test your answer.
-
-Then down to earth. Take ten seconds of video from an ordinary camera. Is there a road? Are we
-indoors or outdoors? Is there only sky? [Build something that can answer those questions](../../labs/research/05-video.md)
-and show it a clip it hasn't seen before. You'll also [get one model to help label a batch of
-frames](../../labs/research/05b-rabbitmq-sam3-detector.md), check a sample of its labels, then
-use the batch to train another model. What happens if the work stops halfway through? You'll
-make it pick up where it left off.
-
-For the [handover](../../labs/research/06-handover.md), give a teammate a notebook they can run
-with a new clip in a clean workspace. Watch what happens when they're the one pressing Run.
-The [Deep Learning syllabus](../syllabi/deep.md) has the readings, videos and exercises for the
-whole stage.
+What can a neural network learn to notice in an image or across a video? You'll study how
+networks learn useful features and how different designs connect information across an image
+or over time. You'll train and evaluate models on images and video, then hand over a result
+a teammate can run on their own. See the [Deep Learning syllabus](../syllabi/deep.md).
 
 ## Plan your time
 
@@ -94,12 +61,12 @@ It shows what to do in order, what to hand in and where to leave time for mentor
 
 ## Learn as you go
 
-If a lab sends you looking for the idea behind a step, open the [chapter index](../reading/chapter-index.md)
-or the videos in your syllabus. If you can already explain the idea and work through a fresh
-example, go spend that time on something new. Stuck? [Ask the coding assistant to walk through
-an example](../reference/RESEARCH_WITH_AGENTS.md#when-you-get-stuck), then try one yourself and
-see if the explanation holds up. Use the team's approved tools and models for team code and
-data. Each exercise tells you which parts to do by hand.
+Give theory its own time. Use the [chapter index](../reading/chapter-index.md)
+and the videos in each syllabus. If a topic feels familiar, try explaining why a method works
+and where it breaks on an example you haven't seen before. Stuck? [Ask the coding assistant
+to walk through an example](../reference/RESEARCH_WITH_AGENTS.md#when-you-get-stuck), then try
+one yourself and see whether the explanation holds up. Use the team's approved tools and models
+for team code and data. Each exercise tells you which parts to do by hand.
 
 Ask your mentor if you're missing access or examples. The [setup guides](../setup/README.md)
 help you get unstuck, the [dataset catalog](../reference/DATASETS.md) tells you what each
