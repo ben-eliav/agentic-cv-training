@@ -29,13 +29,17 @@ recovery command and [offline setup instructions](docs/setup/OFFLINE_SETUP.md), 
 Assume the trainee knows undergraduate programming and is seeing this team and repo for the
 first time. Use [Start here](docs/training/START_HERE.md) as the example for tone. Welcome the
 reader, talk to them directly and give them an action they can take. Explain a new tool or
-team term when it first matters. Read the opening aloud and remove wording you'd never use
-when showing a new teammate their first task.
+team term where the reader needs to use it. If the author supplies wording to use, keep their
+phrasing and jokes and match the tone in the sections you add. Turn editorial placeholders
+such as `(add link)` into links to the relevant instructions or explanation. Read the whole
+page aloud and revise the parts you wrote that you wouldn't say to a new teammate.
 
 - Use [Start here](docs/training/START_HERE.md) as the single welcome and first-steps guide.
-  Use the [training index](docs/TRAINING_INDEX.md) to show the four stages and lead to the
-  syllabi. Each syllabus should say what the trainee will learn and try, then link the reading,
-  exercises, videos and mentor discussion.
+  Take the trainee from workspace setup through all four stages and the handover. Tell them
+  where to find study materials, what they'll show their mentor and where to go for help.
+  Give each stage enough space for a new reader to understand why it matters and what comes
+  next. Use the [training index](docs/TRAINING_INDEX.md) for the course at a glance and the
+  individual syllabi for topics, reading, exercises, videos and mentor discussion.
 - Use the [exercise index](docs/training/EXERCISE_INDEX.md) for assignment order, deliverables
   and hours. Put commands, model names, data formats and acceptance checks in the exercise or
   reference that needs them. Describe the work in ordinary language on overview pages.
@@ -46,8 +50,9 @@ when showing a new teammate their first task.
 - Update the reading lists in the syllabi and regenerate the [chapter index](docs/reading/index.md)
   with [the reading renderer](tools/render_reading_markdown.py). When an assignment moves, follow
   the links from README, Start Here, the relevant syllabus, the exercise index and the mentor
-  pages. Update the active links and keep a short forwarding page for a moved public entry point
-  when people may have bookmarked it.
+  pages. When a reviewer requests a file rename, check the actual path and its inbound links.
+  Update the active links and keep a short forwarding page for a moved public entry point when
+  people may have bookmarked it.
 
 Before opening a docs PR, follow the path from the README as a new trainee and run
 `python3 tools/check_course_links.py`, `python3 tools/check_reading.py` and
