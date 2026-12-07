@@ -2156,7 +2156,7 @@ requires-dist = [
     { name = "torch", marker = "sys_platform != 'linux' and extra == 'torch'", specifier = ">=2.5,<3" },
     { name = "torchvision", marker = "sys_platform == 'linux' and extra == 'detector'", specifier = "==0.22.1", index = "https://download.pytorch.org/whl/cpu" },
     { name = "torchvision", marker = "sys_platform != 'linux' and extra == 'detector'", specifier = "==0.22.1" },
-    { name = "ultralytics", marker = "extra == 'detector'", specifier = "==8.3.203" },
+    { name = "ultralytics", marker = "extra == 'detector'", specifier = ">=8.3.129,<8.4" },
 ]
 provides-extras = ["dev", "torch", "mcp", "detector", "components"]
 
