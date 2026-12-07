@@ -1,28 +1,25 @@
 # Training index
 
-[Repository home](../README.md) · [Start here](training/START_HERE.md) · [Exercise index](training/EXERCISE_INDEX.md)
+[Start here](training/START_HERE.md) · [Practical work and exercise index](training/EXERCISE_INDEX.md) · [Chapter index](reading/index.md)
 
-| Topic | Practical focus |
-| --- | --- |
-| [Development](syllabi/development.md) | Python, workspace and agent setup, labeling, and the first SAM2 service |
-| [Computer vision](syllabi/cv.md) | Plate rectification and image stitching |
-| [Machine learning](syllabi/ml.md) | LPR evaluation, tracklet classification, and detection rescoring |
-| [Deep learning](syllabi/deep.md) | Oriented detection, cloud segmentation, video, and the RabbitMQ/SAM3 workflow |
+Once your [workspace is ready](../labs/research/00-installations.md), start with Development.
+Each syllabus gives you the topics, readings, videos, exercises and ideas to discuss with your
+mentor. The stages build on each other. For example, you'll measure in Machine Learning whether
+the image changes you made in Computer Vision helped.
 
-The topics overlap in practice. The [ML evaluation lab](../labs/research/03-evaluation-ml.md) uses outputs from [Classical CV](../labs/research/02-classical-cv.md), and [oriented detection](../labs/research/04-oriented-detection.md) uses data prepared in the [labeling lab](../labs/research/01-polygons.md). Use the [exercise index](training/EXERCISE_INDEX.md#assignments-in-order) to plan the assignment sequence.
+<a name="study-and-viewing"></a>
 
-Use each syllabus for theory, practical work, viewing and mentor conversation topics. The [exercise index](training/EXERCISE_INDEX.md#time-budget) gives the time budget, and the [mentor guide](mentor/CURRICULUM.md) covers scheduling and readiness.
+## The four stages
 
-[Environment and setup](setup/README.md) · [Technical reference](reference/README.md)
+Use the study and viewing hours to plan with your mentor. Spend more time on topics you haven't
+used before.
 
-## Study and viewing
+| Stage | What you'll learn and try | Study | Viewing and reflection |
+|---|---|---:|---:|
+| [1 · Development](syllabi/development.md) | Write Python a teammate can follow, then use it to build and check part of a working application. | 10–14 h | 3–5 h |
+| [2 · Computer Vision](syllabi/cv.md) | Use geometry to straighten one image and line up two images from the same flight. | 12–18 h | 8–12 h |
+| [3 · Machine Learning](syllabi/ml.md) | Measure whether an image change helped, train a small model and check where it makes mistakes. | 14–22 h | 3–5 h |
+| [4 · Deep Learning](syllabi/deep.md) | Train and evaluate models on images and video, then show a teammate how to run your work. | 16–26 h | 18–28 h |
+| **Total first-pass range** | | **52–80 h** | **32–50 h** |
 
-Set aside this time with your mentor. Spend more time on topics you haven’t used before.
-
-| Part | Suggested study | Suggested viewing/reflection |
-|---|---:|---:|
-| [Development](syllabi/development.md) | 10–14 h | 3–5 h |
-| [CV](syllabi/cv.md) | 12–18 h | 8–12 h |
-| [ML](syllabi/ml.md) | 14–22 h | 3–5 h |
-| [DL](syllabi/deep.md) | 16–26 h | 18–28 h |
-| **Total first-pass range** | **52–80 h** | **32–50 h** |
+[Setup help](setup/README.md) · [Technical reference](reference/README.md) · [Mentor planning](mentor/CURRICULUM.md)

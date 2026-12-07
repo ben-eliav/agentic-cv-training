@@ -2,6 +2,8 @@
 
 [Training index](../TRAINING_INDEX.md) · [Start here](../training/START_HERE.md)
 
+Use this page to schedule the work, see what a trainee should bring to a meeting, and plan time for feedback.
+
 ## Trainee time budget
 
 Use the [exercise index](../training/EXERCISE_INDEX.md#assignments-in-order) for the complete assignment order and its [time budget](../training/EXERCISE_INDEX.md#time-budget) for scheduling. Count study, viewing, corrections and active work once each. Schedule around readiness and record unattended compute separately.

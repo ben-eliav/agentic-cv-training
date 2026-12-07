@@ -2,6 +2,10 @@
 
 [Training index](../TRAINING_INDEX.md)
 
+Learn how to tell whether a change actually helped. You'll compare results before and
+after the image change you made in Computer Vision, train small models and look at the
+examples they get wrong.
+
 ## Topics and local reading
 
 | Topic | Reading in this repository | Apply and explain |
