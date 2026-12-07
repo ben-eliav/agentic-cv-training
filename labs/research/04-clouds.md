@@ -12,11 +12,12 @@ Bring a short deck or written proposal with the following sections. Make a recom
 explain the evidence behind it.
 
 A product manager (PM) sets priorities for users and makes decisions about how the system
-should behave. Your mentor plays that role in this exercise. Before choosing labels or a
-dataset, ask your mentor, “What should count as cloud when deciding where the detector runs?”
-Your mentor may be unfamiliar with the options or their effects. Bring example images,
-explain the benefits and drawbacks of each option, and recommend one. For thin cloud, masking
-it can save detector time on low-visibility regions but may also hide detectable objects.
+should behave. Your mentor knows the technical options and plays the PM role in this exercise.
+Before choosing labels or a dataset, ask your mentor, “What should count as cloud when deciding
+where the detector runs?” In a real project, the PM may be unfamiliar with those options or
+their effects. Bring example images, explain the benefits and drawbacks of each option, and
+recommend one. For thin cloud, masking it can save detector time on low-visibility regions but
+may also hide detectable objects.
 Keeping it can preserve those detections at the cost of more detector work. Ask your mentor
 which tradeoff to prioritize, record the decision, and flag any open assumptions when you present.
 
