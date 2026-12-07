@@ -5,6 +5,11 @@
     "stage": "development"
   },
   {
+    "slug": "good-code",
+    "title": "Writing good code",
+    "stage": "development"
+  },
+  {
     "slug": "python-tools",
     "title": "Types, decorators, concurrency and interactive experiments",
     "stage": "development"

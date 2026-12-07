@@ -12,6 +12,7 @@ practice asking the coding assistant for help and checking its work.
 |---|---|---|
 | Environment, Linux, Git and containers | [Linux, Git, containers and Python foundations](../reading/development-foundations.md) | Use your devbox to explain where code runs, which Python runs it and where files are saved. |
 | Python, modularity and data contracts | [Linux, Git, containers and Python foundations](../reading/development-foundations.md); [NumPy, Pandas, data contracts and visual exploration](../reading/arrays-data.md) | Complete the manual shape-rendering capstone; trace parsing, geometry and rendering. |
+| Readable code and verification | [Writing good code](../reading/good-code.md) | Explain a function's contract, where a rule belongs, and which test would catch a regression. |
 | Advanced Python and concurrency | [Types, decorators, concurrency and interactive experiments](../reading/python-tools.md) | Use type hints and explain decorators, caching, queues and workload-dependent parallelism. |
 | Services, HTTP, SQL and integration | [HTTP, SQL, services and application boundaries](../reading/development-interfaces.md) | Add polygons, then build and deploy the first SAM2 service and minimal CI/CD by hand. |
 | Agent workflows and evidence | [HTTP, SQL, services and application boundaries](../reading/development-interfaces.md) | Practice the selected Matt Pocock skills and check the agent’s claims yourself. |
