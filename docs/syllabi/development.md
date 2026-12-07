@@ -6,17 +6,19 @@
 
 | Topic | Reading in this repository | Apply and explain |
 |---|---|---|
-| Environment, Linux, Git and containers | [Linux, Git, containers and Python foundations](../reading/development-foundations.md) | Configure VS Code and your own pod; explain interpreter, image, process and storage boundaries. |
+| Environment, Linux, Git and containers | [Linux, Git, containers and Python foundations](../reading/development-foundations.md) | Use your devbox to explain where code runs, which Python runs it and where files are saved. |
 | Python, modularity and data contracts | [Linux, Git, containers and Python foundations](../reading/development-foundations.md); [NumPy, Pandas, data contracts and visual exploration](../reading/arrays-data.md) | Complete the manual shape-rendering capstone; trace parsing, geometry and rendering. |
 | Advanced Python and concurrency | [Types, decorators, concurrency and interactive experiments](../reading/python-tools.md) | Use type hints and explain decorators, caching, queues and workload-dependent parallelism. |
 | Services, HTTP, SQL and integration | [HTTP, SQL, services and application boundaries](../reading/development-interfaces.md) | Add polygons, then build and deploy the first SAM2 service and minimal CI/CD by hand. |
-| Agent workflows and evidence | [HTTP, SQL, services and application boundaries](../reading/development-interfaces.md) | After capstone review, configure OMP/local LLM and selected Matt Pocock skills; verify agent claims. |
+| Agent workflows and evidence | [HTTP, SQL, services and application boundaries](../reading/development-interfaces.md) | Practice the selected Matt Pocock skills and check the agent’s claims yourself. |
 
 ## Practical work
 
-1. [Set up the workspace and verify Python](../../labs/research/00-installations.md#first-prepare-python-and-complete-the-manual-exercise).
-2. Complete [Shape Rendering by hand](../../labs/research/00-python-manual.md) and get mentor sign-off.
-3. Return for [approved OMP and skills setup](../../labs/research/00-installations.md#then-prepare-omp-and-skills).
+Once you've finished [Stage 0 workspace setup](../../labs/research/00-installations.md), start the Development work.
+
+1. [Prepare Python, the debugger and the local model connection](../setup/GETTING_STARTED_INTERNAL.md#stage-1-prepare-for-development).
+2. [Draw pandas with Python](../../labs/research/01-python-manual.md) and review your code with your mentor.
+3. [Practice the Matt Pocock skills](../reference/SKILLS_STAGE1.md).
 4. [Add polygons and oriented boxes](../../labs/research/01-polygons.md).
 5. [Build and deploy the first SAM2 service by hand](../../labs/research/01b-sam2-service.md).
 

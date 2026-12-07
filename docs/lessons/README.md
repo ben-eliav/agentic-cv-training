@@ -12,5 +12,5 @@ The short lessons below are practical supplements to that restored theory route.
 | Evaluation and ML | [03-metrics-ml](03-metrics-ml.md) |
 | DL and representation | [04-torch](04-torch.md); [05-clouds](05-clouds.md); [06-video](06-video.md); [07-open-models](07-open-models.md) |
 
-Stage 0 additionally uses [SKILLS_STAGE0](../reference/SKILLS_STAGE0.md). Research conversations use [RESEARCH_WITH_AGENTS](../reference/RESEARCH_WITH_AGENTS.md).
+During Development, try the [Matt Pocock skills lab](../reference/SKILLS_STAGE1.md). Research conversations use [RESEARCH_WITH_AGENTS](../reference/RESEARCH_WITH_AGENTS.md).
 A chapter is a concise core, not a claim to reproduce a university course in a few pages.

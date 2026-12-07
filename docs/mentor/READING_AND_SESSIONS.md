@@ -43,7 +43,7 @@ The lab's start card identifies any approval needed before continuing.
 
 | Lab | Reference if needed | Try before the meeting |
 | --- | --- | --- |
-| Setup | [Required setup order](../setup/GETTING_STARTED_INTERNAL.md#required-setup-order) | Which interpreter does the attached debugger use? Show it at a breakpoint. |
+| Development tools | [Choose an interpreter and try the debugger](../setup/GETTING_STARTED_INTERNAL.md#vs-code-interpreter-and-debugger) | Which interpreter does the attached debugger use? Show it at a breakpoint. |
 | Manual Python | [Python modularity example](../reference/WORKED_EXAMPLES.md#python-modularity) and [shape handout](../reading/legacy-shape-rendering.md) | If only the input format changes, which responsibilities should stay the same? |
 | Polygons and SAM2 | [Trace one image from request to response](../reading/development-interfaces.md#trace-one-image-from-request-to-response) | Where would you verify a record after reload? What would you inspect after a health check passes but inference fails? |
 | Classical CV | [Plate rectification](../lessons/02-classical-cv.md#hough-and-plate-rectification) and [stitching](../lessons/02-classical-cv.md#stitching-exactly-two-images) | Follow one coordinate through each transform and say where it is expressed. |

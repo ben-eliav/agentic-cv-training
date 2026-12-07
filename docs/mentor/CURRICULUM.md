@@ -10,7 +10,7 @@ Use the [trainee guide's assignment table](../training/TRAINEE_GUIDE.md#practica
 
 Schedule the [two mentor conversations for each part](READING_AND_SESSIONS.md#two-conversations-for-each-part) around trainee readiness. Reserve four hours separately for mentor preparation. Use the [lab readiness prompts](READING_AND_SESSIONS.md#first-pass-readiness-by-lab) and [mentor conversation topics in each syllabus](../TRAINING_INDEX.md).
 
-Use [environment setup](../setup/README.md) to arrange access, approved assets and the internal handoff before the trainee needs them.
+Help the trainee get access to their [Stage 0 workspace](../../labs/research/00-installations.md). Start mentor questions and code review with [Stage 1 · Development](../syllabi/development.md).
 
 ## Completion and fallback
 

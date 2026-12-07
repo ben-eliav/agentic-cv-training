@@ -4,7 +4,7 @@ This page moved to [the current guide](setup/GETTING_STARTED_INTERNAL.md).
 
 ## Required setup order
 
-[Open this section](setup/GETTING_STARTED_INTERNAL.md#required-setup-order).
+[Set up your workspace](setup/GETTING_STARTED_INTERNAL.md#stage-0-set-up-your-workspace), then [prepare for Development](setup/GETTING_STARTED_INTERNAL.md#stage-1-prepare-for-development).
 
 ## OMP and the local LLM
 

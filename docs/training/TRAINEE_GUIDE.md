@@ -6,9 +6,9 @@ When an idea is unclear, try the [agent explanation and teach-back routine](../r
 
 ## Order and working rules
 
-Start with VS Code, your own OpenShift pod and Python/uv through Artifactory. Do the Shape Rendering
-capstone manually before installing/updating/configuring OMP. After review, configure OMP with
-the approved local LLM and learn the selected Matt Pocock workflows.
+Set up your VS Code, devbox and OMP in [Stage 0](../../labs/research/00-installations.md).
+In Development, prepare Python, connect OMP to the team model and write the Shape Rendering code.
+Use OMP for questions about concepts. After review, try the selected Matt Pocock skills.
 
 Then complete labeling, polygons and oriented boxes and the first SAM2 service. Build that first service and its
 minimal GitLab build/push/deploy pipeline by hand: Dockerfile, image, registry push, OpenShift
@@ -29,8 +29,8 @@ belongs in work. Both columns count only time the trainee is actively engaged.
 
 | Assignment, in order | Work (h) | Corrections (h) | What you deliver |
 |---|---:|---:|---|
-| [Guided environment](../../labs/research/00-installations.md#first-prepare-python-and-complete-the-manual-exercise) + [OMP/skills after sign-off](../../labs/research/00-installations.md#then-prepare-omp-and-skills) | 6 | 0 | VS Code/pod, Python/Artifactory first; OMP only after Python review |
-| [Manual Python capstone](../../labs/research/00-python-manual.md) | 22 | 2 | XML shape parser and panda drawing; modularity |
+| [Workspace setup](../../labs/research/00-installations.md) + [Development preparation](../setup/GETTING_STARTED_INTERNAL.md#stage-1-prepare-for-development) and [skills practice](../reference/SKILLS_STAGE1.md) | 6 | 0 | VS Code connected to your devbox, OMP installed, Python and the model connection checked, selected skills demonstrated |
+| [Manual Python capstone](../../labs/research/01-python-manual.md) | 22 | 2 | XML shape parser and panda drawing; modularity |
 | [Labeling application](../../labs/research/01-polygons.md) | 20 | 4 | Polygon and oriented box editing, persistence and consumer checks |
 | [First SAM2 service + GitLab CI/CD](../../labs/research/01b-sam2-service.md) | 14 | 2 | Manual Docker/image/push, Deployment/Service/Route and build/push/deploy pipeline |
 | [LPR preprocessing](../../labs/research/02-classical-cv.md#task-1-rectify-a-plate-before-recognition) | 11 | 2 | Hough-based rectification |

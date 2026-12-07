@@ -14,7 +14,7 @@ Do not store credentials here. Use the [research environment handoff](../docs/se
 | Optional CLIP/Grounding DINO/Qwen2.5-VL implementation and complete offline model/processor bundle | FILL_IN |
 | Model/processor/tokenizer paths, revisions/hashes, offline fresh-load command and resources | FILL_IN |
 | VS Code distribution/extensions and remote connection method | FILL_IN |
-| Personal OpenShift pod/namespace, workspace and identity verification | FILL_IN |
+| OpenShift namespace, approved devbox template, personal workspace and identity verification | FILL_IN |
 | OMP approved version/source, internal installation command and configuration location | FILL_IN |
 | Local LLM provider/protocol, endpoint and exact served model ID (currently QWEN 3.8) | FILL_IN |
 | OMP authentication method/secret reference and service support owner (no secret values) | FILL_IN |

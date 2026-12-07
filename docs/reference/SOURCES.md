@@ -41,7 +41,7 @@ Exact URLs are retained from the source documents; no current duration or timest
 
 [Upstream README](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/README.md), pinned at `5beb35b040e3de97e54fa9e386d7e42d15c295c2` and inspected 24 October 2026.
 See [the catalog](MATT_POCOCK_CATALOG.md) for exact entry links and
-[stage 0](SKILLS_STAGE0.md) for selected practice and offline installation.
+[the skills lab](SKILLS_STAGE1.md) for selected practice and offline installation.
 No internal installation or activation is claimed.
 
 ## Original development influences

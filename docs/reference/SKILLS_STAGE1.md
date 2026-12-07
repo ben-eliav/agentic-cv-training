@@ -1,16 +1,15 @@
-# Stage 0 — Matt Pocock skills: installation and exposure
+# Stage 1 · Practice the Matt Pocock skills
 
 The required collection is **Matt Pocock's engineering/productivity skills**.
 A skill supplies instructions, not tools, permissions, dependencies or proof that code works.
 
-Before installing/activating skills, complete [VS Code, personal OpenShift pod and OMP/local-LLM
-setup](../setup/GETTING_STARTED_INTERNAL.md#required-setup-order). Run the activation experiment in that
-OMP environment against the approved local model (currently QWEN 3.8); unsupported skill discovery
-or tool calling must be recorded as blocked rather than assumed from file presence.
+Start after the [Python exercise review](../../labs/research/01-python-manual.md#submit-and-demonstrate).
+Run the activation experiment with [OMP connected to the team model](../setup/GETTING_STARTED_INTERNAL.md#omp-and-the-local-llm) in your devbox.
+If skill discovery or tool calling fails, record the blocker.
 
 ## Scope and time
 
-Within the existing six-hour guided setup, reserve about 75 minutes for installation, catalog
+Within the existing six-hour workspace and Development preparation allocation, reserve about 75 minutes for installation, catalog
 orientation and one activation experiment. A 30-minute mentor teach-back stays inside an existing meeting
 after the manual Python review and OMP setup. Spread deeper practice across the existing agent-work, skills,
 review and research assignments; do not add another course or require reading every full skill.
@@ -20,7 +19,7 @@ review and research assignments; do not add another course or require reading ev
    entries as such. Do not read all bodies or install everything merely to browse descriptions.
 2. Read the selected entry instructions below and their relevant references, on demand, before use.
 3. Demonstrate a small coherent workflow, then reuse the remaining skills in later assignments.
-   The mentor samples understanding; there is no requirement to execute every skill in stage 0.
+   The mentor samples understanding; there is no requirement to execute every skill in this lab.
 
 ## Focused practice
 
@@ -87,7 +86,7 @@ not add hours to the current syllabus.
 
 No separate repair project, mandatory skill rewrite or additional capstone is required by these
 references. Internal skill/MCP discovery, success,
-failure and fallback remain part of stage 0's existing readiness checks; unavailable tools are
+failure and fallback remain part of Development's readiness checks; unavailable tools are
 marked BLOCKED with an owner. Do not repeat their walkthrough for each worksheet. The optional
 Torch example is used only if assigned. Read selected skill bodies when needed, not all at setup.
 If the approved local model exceeds a practice cap, narrow the example with the mentor and record

@@ -1,6 +1,6 @@
 # Add polygons and oriented boxes to the labeling application
 
-[Development syllabus](../../docs/syllabi/development.md) · [Companion lesson](../../docs/lessons/01-development.md) · Previous: [OMP and skills setup](00-installations.md#then-prepare-omp-and-skills) · Next: [First SAM2 service](01b-sam2-service.md)
+[Development syllabus](../../docs/syllabi/development.md) · [Companion lesson](../../docs/lessons/01-development.md) · Previous: [Matt Pocock skills lab](../../docs/reference/SKILLS_STAGE1.md) · Next: [First SAM2 service](01b-sam2-service.md)
 
 ## Start here
 

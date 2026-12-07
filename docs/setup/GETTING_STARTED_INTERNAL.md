@@ -1,26 +1,24 @@
 # Guided setup in the internal network
 
-Goal: use the correct project environment in VS Code/Jupyter and demonstrate a known request,
-persisted output and accessible team documentation. The mentor helps throughout. This is teaching,
-not a DevOps examination. The internal stack already exists; do not rebuild infrastructure.
-The mentor supplies actual URLs, approved identities, versions and fixture outputs in
-[templates/internal-environment.example.md](../../templates/internal-environment.example.md) inside the internal copy only.
+## Stage 0: set up your workspace
 
-For every check record action, expected output, actual output, PASS/BLOCKED and escalation owner.
-Do not commit tokens, kubeconfig, credentials or internal-only addresses to the public repository.
+Follow the [workspace checklist](../../labs/research/00-installations.md). Ask for the approved
+VS Code distribution, your namespace, the team's **devbox** OpenShift template, the supported
+remote connection method and the approved OMP installer. The team records the actual template,
+versions and commands in its copy of the [environment map](../../templates/internal-environment.example.md).
+Check that the VS Code terminal opens in your pod and OMP launches there. Keep credentials and
+internal addresses in the approved team systems.
 
-## Required setup order
+## Stage 1: prepare for Development
 
-1. Install VS Code using the approved internal distribution.
-2. With the mentor, obtain your own OpenShift development pod and connect VS Code to it using
-   the team's supported remote connection method. Verify the terminal and workspace are in that pod.
-3. Prepare Python/uv through Artifactory, the VS Code interpreter/debugger and required access below.
-   Complete [the manual Python capstone](../../labs/research/00-python-manual.md) in that pod
-   (approximately three working days). Do not install, update or configure OMP yet. Disable any
-   existing coding agents and AI code completion for the exercise.
-4. After mentor review of the capstone, install/configure **OMP** and connect it to the approved
-   **local LLM service, currently QWEN 3.8**. Complete the checks below before agent-assisted labs
-   and Matt Pocock skill activation, then finish remaining readiness checks.
+1. [Clone the project in your devbox](#gitlab-and-vs-code).
+2. [Set up Python and uv](#python-and-uv-through-artifactory), then
+   [select the interpreter and try the debugger](#vs-code-interpreter-and-debugger).
+3. [Connect OMP to the approved local model](#omp-and-the-local-llm) and check the connection.
+4. [Draw pandas with Python](../../labs/research/01-python-manual.md) and review your code
+   with your mentor. Then [practice the Matt Pocock skills](#matt-pocock-skills).
+5. Use the remaining checks below when you reach the corresponding Development work. Record the
+   action, expected and actual output, and the owner of any blocked check.
 
 ## GitLab and VS Code
 
@@ -39,13 +37,9 @@ and project access. The mentor helps rather than grading your infrastructure tro
 
 ## OMP and the local LLM
 
-After VS Code is connected to your personal OpenShift pod and the
-[manual Python capstone](../../labs/research/00-python-manual.md) has been reviewed, install the team's approved OMP
-version in the remote environment and configure its provider, internal model endpoint and exact
-served model identifier. The current team model is QWEN 3.8; the service owner supplies the actual
-identifier rather than inferring it from that display name. Use the approved internal OMP package
-or image and installation recipe from the mentor. The local LLM may be a shared internal service;
-this step does not require every trainee to deploy a model server or download model weights.
+Open the OMP installation from Stage 0 and set its provider, internal endpoint and exact
+served model ID. The team hosts the current model, Qwen 3.8. Get the served ID from the
+service owner and connect to it from your devbox.
 
 The mentor fills the OMP version/source/install command, remote connection method, endpoint,
 provider/protocol, model ID, authentication method and support owner in the internal copy of
@@ -123,11 +117,11 @@ Do not copy a token-bearing notebook URL into the MR.
 
 ## Matt Pocock skills
 
-Complete [SKILLS_STAGE0](../reference/SKILLS_STAGE0.md). Install the approved pinned Matt Pocock bundle with support files; skim catalog descriptions and
+Complete [the Matt Pocock skills lab](../reference/SKILLS_STAGE1.md). Install the approved pinned Matt Pocock bundle with support files; skim catalog descriptions and
 practice the selected engineering/productivity workflows. Verify actual loading and a
 negative trigger, not only file presence. Run one bounded teaching workflow in the approved environment.
 Record a blocked activation honestly. Review skills in an existing mentor window after the
-manual Python review and OMP setup; the first meeting may be the Python review itself.
+manual Python review. The first meeting may be the Python review itself.
 
 ## Known code smoke
 
@@ -211,11 +205,10 @@ and examples are allowed; the trainee assembles, runs and explains the configura
 The mentor supplies an existing runner, approved build mechanism and teaching deployment access;
 runner administration and an advanced YAML/CI course are not required.
 
-## Completion checklist
+## Development readiness checklist
 
-- VS Code installed and connected to the trainee's own OpenShift development pod.
-- Manual Python capstone completed and reviewed before OMP installation/update/configuration.
-- OMP installed there; current local QWEN 3.8 route, workspace tools and reconnect checks verified.
+- Shape Rendering exercise completed and reviewed.
+- Approved OMP model route, workspace tools and reconnect checks verified.
 - Internal clone/revision and correct VS Code interpreter/debugger.
 - Approved dependency environment and restartable Jupyter kernel.
 - Matt Pocock catalog skimmed, selected skills practiced and installation/activation evidence checked.
