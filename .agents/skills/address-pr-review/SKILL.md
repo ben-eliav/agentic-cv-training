@@ -14,7 +14,10 @@ description: Address feedback on an existing pull request in this repository. Us
 ## Fix the underlying issue
 
 1. Restate what each comment asks you to change. Search the repo for other places where the same issue occurs. Check the relevant callers, docs, links, examples, and tests. Apply the same fix wherever the concern holds and preserve what the reviewer asked to keep.
-2. Make small commits organized by concern so a reviewer can inspect each change by itself. Group comments that need the same fix. Follow an explicit request for a different commit count.
+2. Make a focused commit that addresses the comment's direct request. If the investigation finds
+   a broader instance of the same problem that warrants a fix, make that change in a separate
+   follow-up commit so the reviewer can inspect each change independently. Follow an explicit
+   request for a different commit count or grouping.
 3. Run checks that exercise the changed behavior and inspect the final diff. Push to the existing PR's head branch without rewriting its history. Check that the intended commits are visible on the PR before posting replies.
 
 ## Reply to comments that still need an answer
