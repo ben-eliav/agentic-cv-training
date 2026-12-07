@@ -5,7 +5,7 @@ the imagery assignments. Scene understanding uses ordinary ground, handheld or v
 it is not satellite video. Drone footage covers aerial detection and the separate airborne stitching task.
 
 This is a reference catalog, not another reading course or a requirement to download every source.
-Acquire and prepare one small subset per task. Reuse LPR data for evaluation and video data for handover.
+Start with a small subset per task. Reuse LPR data for evaluation and video data for handover.
 Official project/download entry points were checked on 23 October 2026. Archives, annotation files
 and internal availability have not been inspected here; suggested subset sizes are planning targets.
 
@@ -17,7 +17,7 @@ and internal availability have not been inspected here; suggested subset sizes a
 | 2: stitch two images from a flight | [UAVid, video-supported release](https://uavid.nl/) | An approved team flight with two overlapping frames |
 | 3: tracklet motion classification | [UA-DETRAC, author download entry](https://www.albany.edu/faculty/mchang2/chang_download.html) | [VIRAT ground-camera video and tracks](https://viratdata.org/) |
 | 3: remote-sensing detection rescoring | [DOTA](https://captain-whu.github.io/DOTA/dataset.html) | [SpaceNet 4 off-nadir buildings](https://spacenet.ai/off-nadir-building-detection/) for an angle-focused variant |
-| 4A: cloud segmentation proposal | [CloudSEN12 / CloudSEN12+](https://cloudsen12.github.io/) | Approved team imagery with independent cloud labels |
+| 4A: cloud segmentation | [Find and justify your own dataset](#cloud-segmentation) | |
 | 4B: ordinary-camera scene understanding | [MEVA ground-camera subset](https://mevadata.org/) | [BDD100K](https://github.com/bdd100k/bdd100k) driving video or [VIRAT ground-camera subset](https://viratdata.org/) |
 | Handover: operational video notebook | The same local Part 4B subset and manifest | New clips from held-out ordinary cameras, not another benchmark |
 
@@ -29,10 +29,10 @@ prepared sample later is useful, but does not establish that an internal data mo
 
 ## Acquire a working subset
 
-Data acquisition is part of the assignment. Follow the source's download/access instructions;
-use a small subset rather than the entire benchmark. A request form, account or manual annotation
+Data acquisition is part of the assignment. Follow the source's download/access instructions
+and your assignment's dataset scope. A request form, account or manual annotation
 step is work to plan, not a reason to replace the task with the procedural smoke fixture. If access
-cannot be obtained within the assignment's budget, agree another listed source with the mentor.
+cannot be obtained within the assignment's budget, agree on a suitable alternative with the mentor.
 Inside the closed network, use the owner's approved import procedure; internal connectivity and
 transfer paths are supplied separately. Do not try to obtain external data from an isolated pod.
 
@@ -45,8 +45,8 @@ transfer paths are supplied separately. Do not try to obtain external data from 
    few images and a video, inspect their annotations and retain their original IDs.
 4. Write [an image manifest](COMPONENTS.md#image-manifest) for image inference, or retain source
    video IDs for tracking. Freeze grouped train/validation/test assignments before model fitting.
-5. Run [the supplied component command](COMPONENTS.md) on a small subset and inspect its overlays
-   or frame records. This establishes that data and frozen inference connect before your change.
+5. If your assignment provides a [component command](COMPONENTS.md), run it on a small subset
+   and inspect its overlays or frame records. This checks that data and inference connect.
 
 | Task | Acquire from source | Local preparation required |
 |---|---|---|
@@ -55,7 +55,6 @@ transfer paths are supplied separately. Do not try to obtain external data from 
 | Stitching | UAVid download instructions: video-supported release, not only semantic still images | Select two overlapping frames from the same flight, record sequence/frame timestamps; inspect overlap manually |
 | Motion | UA-DETRAC author download page: videos plus tracking annotations, or VIRAT ground-camera release | Select 6-10 sequences; run the supplied tracklet producer, or adapt the provided source tracks with provenance. Add independent motion labels; keep whole sequences/cameras together |
 | Rescoring | DOTA `images` and `labelTxt` for the same release/partition | Select 50-100 parent images; preserve parent/tile coordinates and annotation polygons. Run frozen vehicle inference, define the target class grouping and HBB conversion for this supplied model; preserve null metadata |
-| Clouds | CloudSEN12 project: follow its data/loading example for a pinned release | Select 50-100 patches with suitable dense GT and required bands, retain ROI/date IDs |
 | Video | MEVA site: download instructions plus annotation repositories, select ground EO footage | Extract 120-200 ten-second clips with camera/recording/time IDs; add road/indoor/sky labels. Use the existing video baseline and prepared open-model probe |
 
 For CCPD, the source README documents archive access and filename fields for text, box and corner
@@ -64,9 +63,8 @@ recognizer before choosing it for full-plate LPR evaluation. Do not silently eva
 For RodoSol, retain its annotation text alongside each image; corner order and plate text must be
 confirmed from the dataset README and a visual sample. Access approval is not guaranteed.
 
-For the cloud proposal, opening and inspecting an approved small subset is enough; training a
-cloud model is not required. For every source, a URL is an acquisition entry point, not a claim
-that access or organizational reuse has already been approved.
+For every source, a URL is an acquisition entry point, not a claim that access or organizational
+reuse has already been approved.
 
 ## Labeling application
 
@@ -139,14 +137,12 @@ claim about bus dimensions. Use the source's release-specific imagery/label term
 
 ## Cloud segmentation
 
-CloudSEN12 and its newer CloudSEN12+ collection target Sentinel-2 cloud/cloud-shadow understanding.
-Use its official examples to locate data, and pin the exact release and label protocol. The original
-collection has dense, scribble and unlabeled groups; only appropriate dense GT should support dense
-segmentation evaluation. A proposal can inspect about 50-100 prepared patches without training a
-new model. Split by geographic ROI with all related dates grouped. Match the available inference
-bands: a multispectral result is not evidence for RGB-only imagery. The original release specifies
-CC BY-NC 4.0; inspect the exact selected release's terms before internal packaging. This remains
-an eight-hour proposal, not a requirement to transfer the full archive or train on it.
+Dataset selection is part of the [cloud segmentation exercise](../../labs/research/04-clouds.md).
+Compare candidates against the imagery, inputs and labels your proposal needs. Once you have a
+candidate you can access, record its release and usage terms, check the image and mask alignment,
+and keep scene, location and acquisition identifiers for grouped splits. Inspect a small real
+subset for exploratory analysis. You can train the baseline on the full dataset if it fits the
+exercise's compute budget. Otherwise, choose a subset that fits.
 
 ## Ordinary-camera video and handover
 

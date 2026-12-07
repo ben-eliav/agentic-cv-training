@@ -26,7 +26,7 @@ that a teammate can run.
 ## Practical work
 
 - [YOLO11 oriented detection and experiments](../../labs/research/04-oriented-detection.md)
-- [Cloud segmentation proposal](../../labs/research/04-clouds.md)
+- [Cloud segmentation research project](../../labs/research/04-clouds.md)
 - [Ordinary-camera video](../../labs/research/05-video.md), including the [open-model probe](../lessons/07-open-models.md#one-hour-intuition-probe-not-three-deployments) before the baseline
 - [RabbitMQ/SAM3 and detector training](../../labs/research/05b-rabbitmq-sam3-detector.md)
 - [Operational handover](../../labs/research/06-handover.md)

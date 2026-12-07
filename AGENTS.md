@@ -19,6 +19,9 @@ only when applicable, check their actual activation, and inspect semantic diffs.
 checks and report limitations. Core checks: uv run --no-sync pytest; uv run --no-sync ruff check .;
 uv run --no-sync researchlab-demo smoke --root artifacts/baseline-check.
 
+Use [Address PR Review](.agents/skills/address-pr-review/SKILL.md) when asked to address
+feedback on an existing pull request.
+
 Active documentation is English. References to repository files use clickable relative Markdown
 links resolved from the referring document. Check targets after renames. Runtime dependencies,
 data and models must be available locally; missing assets must name their expected location,

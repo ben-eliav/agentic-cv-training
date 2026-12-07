@@ -1,6 +1,6 @@
 # Cloud segmentation as an operational decision
 
-[Deep Learning syllabus](../syllabi/deep.md) · [Cloud segmentation proposal](../../labs/research/04-clouds.md)
+[Deep Learning syllabus](../syllabi/deep.md) · [Cloud segmentation research project](../../labs/research/04-clouds.md)
 
 This short lesson supplements that route; reading completion is optional when understanding is demonstrated.
 
@@ -25,5 +25,5 @@ state that the operational effect is unmeasured rather than fabricate it.
 
 Define partial-tile behavior and the tradeoff between skipping, expanding a mask, processing uncertain
 areas or falling back. Save the reason for skipped coverage, model/mask revision and acquisition time.
-The proposal ends with a small falsifiable experiment, data/resource requirements and a conditional
-recommendation. Training a full cloud system is not a core assignment.
+End the proposal with a falsifiable experiment, the data and resources it needs, and a conditional
+recommendation. After the review, train and evaluate one simple baseline to test that recommendation.
