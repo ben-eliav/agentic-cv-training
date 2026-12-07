@@ -12,4 +12,4 @@ This page moved to [the current guide](mentor/READING_AND_SESSIONS.md).
 
 ## Four study routes
 
-[Open the training index](TRAINING_INDEX.md) for the current routes or [view the study estimates](training/TRAINEE_GUIDE.md#study-lectures-and-viewing).
+[Open the training index](TRAINING_INDEX.md) for the current routes or [view the study estimates](TRAINING_INDEX.md#study-and-viewing).

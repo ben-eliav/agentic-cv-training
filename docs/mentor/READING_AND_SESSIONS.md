@@ -14,7 +14,7 @@ construct counterexamples and test a hypothesis. Verify the answer and explain i
 Use approved endpoints for internal code/data, and preserve the existing manual boundaries for
 the Python capstone and the first SAM2 service setup.
 
-Use the [trainee guide](../training/TRAINEE_GUIDE.md#study-lectures-and-viewing) for study and viewing estimates. Each syllabus links to its courses, reading and practical work.
+Use the [training index](../TRAINING_INDEX.md#study-and-viewing) for study and viewing estimates. Each syllabus links to its courses, reading and practical work.
 
 ## Two conversations for each part
 

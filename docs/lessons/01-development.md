@@ -32,3 +32,24 @@ requirements and unverified integration. See [ENGINEERING.md](../reference/ENGIN
 
 Self-check: predict a join with duplicate keys, explain a mutated view, and trace a request through
 its actual boundaries. Use the agent to learn the concept, then explain a new input without it.
+
+## Writing code someone else can read
+
+Start with Robert “Uncle Bob” Martin's Clean Code videos,
+[lesson 1](https://www.youtube.com/watch?v=7EmboKQH8lM) and
+[lesson 2](https://www.youtube.com/watch?v=2a_ytyt9sf8). Then try these ideas in your panda renderer.
+
+- **Naming.** A reader seeing `parse_shape` for the first time can guess what it does. Give
+  inputs names that say what they mean or which units they use, such as `radius_px`.
+- **Magic strings.** A literal like `"circle"` is part of the input format. If several modules
+  repeat it, put that rule in the parser so fixing or extending it has one obvious home.
+- **Single responsibility and modularity.** Give parsing, geometry and drawing different jobs.
+  If the input format changes, you should be able to see where to make the change and test that
+  part on its own.
+- **Design patterns.** A pattern is a reusable way to organize code for a recurring problem.
+  If you keep adding shapes and the selection code gets hard to follow, a lookup from shape names
+  to drawing functions can give you one place to extend it. The
+  [design patterns playground](../playgrounds/design-patterns.html) has more examples.
+
+Ask someone to skim a function and tell you what it does. If you have to explain three unrelated
+jobs before they can follow it, see if you can split it or give it a better name.

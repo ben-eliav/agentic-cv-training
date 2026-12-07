@@ -1,6 +1,6 @@
 # Curriculum and scheduling
 
-[Training index](../TRAINING_INDEX.md) · [Trainee guide](../training/TRAINEE_GUIDE.md)
+[Training index](../TRAINING_INDEX.md) · [Start here](../training/START_HERE.md)
 
 ## Trainee time budget
 

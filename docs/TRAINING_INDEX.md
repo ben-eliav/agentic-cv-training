@@ -14,3 +14,15 @@ The topics overlap in practice. The [ML evaluation lab](../labs/research/03-eval
 Use each syllabus for theory, practical work, viewing and mentor conversation topics. The [exercise index](training/EXERCISE_INDEX.md#time-budget) gives the time budget, and the [mentor guide](mentor/CURRICULUM.md) covers scheduling and readiness.
 
 [Environment and setup](setup/README.md) · [Technical reference](reference/README.md)
+
+## Study and viewing
+
+Set aside this time with your mentor. Spend more time on topics you haven’t used before.
+
+| Part | Suggested study | Suggested viewing/reflection |
+|---|---:|---:|
+| [Development](syllabi/development.md) | 10–14 h | 3–5 h |
+| [CV](syllabi/cv.md) | 12–18 h | 8–12 h |
+| [ML](syllabi/ml.md) | 14–22 h | 3–5 h |
+| [DL](syllabi/deep.md) | 16–26 h | 18–28 h |
+| **Total first-pass range** | **52–80 h** | **32–50 h** |

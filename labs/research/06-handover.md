@@ -1,6 +1,6 @@
 # Hand over a reproducible video inference path
 
-[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/06-video.md) · Previous: [RabbitMQ/SAM3](05b-rabbitmq-sam3-detector.md) · [Completion checklist](../../docs/training/TRAINEE_GUIDE.md#completion)
+[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/06-video.md) · Previous: [RabbitMQ/SAM3](05b-rabbitmq-sam3-detector.md) · [What to show in review](../../docs/training/START_HERE.md#when-youre-ready-to-show-your-work)
 
 ## Start here
 
