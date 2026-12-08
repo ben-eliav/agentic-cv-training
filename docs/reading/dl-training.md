@@ -1,5 +1,9 @@
 # Neural networks, backpropagation, optimization and reliable training
 
+<!-- trainee-navigation -->
+[← Previous — Deep Learning course videos and reading](deep.md) · [Next → — CNNs, receptive fields and efficient architecture families](dl-cnns.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A trainable model turns input values into a prediction. To change its predictions, we need adjustable numbers called weights, a way to measure error and a rule for updating the weights. The chapter builds this path from a single computation to a training loop that can be checked after a restart.
@@ -196,3 +200,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://yassin01.medium.com/adam-vs-adamw-understanding-weight-decay-and-its-impact-on-model-performance-b7414f0af8a1](https://yassin01.medium.com/adam-vs-adamw-understanding-weight-decay-and-its-impact-on-model-performance-b7414f0af8a1)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Deep Learning course videos and reading](deep.md) · [Next → — CNNs, receptive fields and efficient architecture families](dl-cnns.md)
+<!-- /trainee-navigation -->

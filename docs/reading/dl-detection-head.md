@@ -1,5 +1,9 @@
 # Detection heads: dense CNNs and DETR-style decoders
 
+<!-- trainee-navigation -->
+[← Previous — Classification heads on CNN and Transformer embeddings](dl-classification-head.md) · [Next → — Segmentation heads: feature grids, skip connections and mask queries](dl-segmentation-head.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Oriented detection](../../labs/research/04-oriented-detection.md).
@@ -81,3 +85,7 @@ Original DETR extracts image features with a CNN and then uses a Transformer enc
 </details>
 
 Primary sources: [DETR](https://arxiv.org/abs/2005.12872), [Deformable DETR](https://arxiv.org/abs/2010.04159) and [Detection DINO](https://arxiv.org/abs/2203.03605). See the [detection and segmentation survey](dl-detection.md) for the wider architecture families.
+
+<!-- trainee-navigation -->
+[← Previous — Classification heads on CNN and Transformer embeddings](dl-classification-head.md) · [Next → — Segmentation heads: feature grids, skip connections and mask queries](dl-segmentation-head.md)
+<!-- /trainee-navigation -->

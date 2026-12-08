@@ -1,5 +1,9 @@
 # HTTP, SQL, services and application boundaries
 
+<!-- trainee-navigation -->
+[← Previous — Types, decorators, concurrency and interactive experiments](python-tools.md) · [Next → — Guided setup in the internal network](../setup/GETTING_STARTED_INTERNAL.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Labeling and persistence](../../labs/research/01-polygons.md) · [First SAM2 service](../../labs/research/01b-sam2-service.md) · [RabbitMQ recovery](../../labs/research/05b-rabbitmq-sam3-detector.md).
@@ -131,3 +135,7 @@ A component contract includes data formats, units, label order, supported shapes
 ## Connecting the service boundaries
 
 The SAM2 and RabbitMQ assignments give these interfaces a concrete setting: a request becomes model work, an output is persisted and another component consumes it. The archived HTTP/SQL outline did not specify separate exercises. In the active projects, following one result across these boundaries reveals what has actually completed and what could still be repeated after a failure.
+
+<!-- trainee-navigation -->
+[← Previous — Types, decorators, concurrency and interactive experiments](python-tools.md) · [Next → — Guided setup in the internal network](../setup/GETTING_STARTED_INTERNAL.md)
+<!-- /trainee-navigation -->

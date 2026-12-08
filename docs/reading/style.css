@@ -6,3 +6,4 @@
 .paper-figure img{display:block;width:auto;max-width:100%;margin:auto;max-height:38rem;object-fit:contain}
 .paper-figure figcaption{margin:.75rem 0 0;color:#52647a;font-size:.9em}
 .figure-reading{margin:.5rem 0 1.5rem}
+main > .trainee-navigation{margin-top:2rem;padding-top:1rem;border-top:1px solid #dce3ed}

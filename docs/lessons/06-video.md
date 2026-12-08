@@ -1,5 +1,9 @@
 # Video representations and consumer questions
 
+<!-- trainee-navigation -->
+[← Previous — Embeddings, VLMs and open-vocabulary detection](07-open-models.md) · [Next → — Answer three questions about a ten-second clip](../../labs/research/05-video.md)
+<!-- /trainee-navigation -->
+
 [Deep Learning syllabus](../syllabi/deep.md) · [Ordinary-camera video](../../labs/research/05-video.md) · [Operational handover](../../labs/research/06-handover.md)
 
 This short lesson supplements that route; reading completion is optional when understanding is demonstrated.
@@ -40,3 +44,7 @@ explain every critical line and imported helper yourself during the teach-back.
 
 Required companion: [embeddings, VLMs, open-vocabulary detection and open-model usage](07-open-models.md).
 Use its shared introduction instead of repeating the representation basics here.
+
+<!-- trainee-navigation -->
+[← Previous — Embeddings, VLMs and open-vocabulary detection](07-open-models.md) · [Next → — Answer three questions about a ten-second clip](../../labs/research/05-video.md)
+<!-- /trainee-navigation -->

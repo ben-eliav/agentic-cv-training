@@ -1,6 +1,10 @@
 # Add SAM2-assisted annotation and deploy your first service
 
-[Development syllabus](../../docs/syllabi/development.md) · [Companion lesson](../../docs/lessons/01-development.md) · Previous: [Labeling](01-polygons.md) · Next: [Classical CV](02-classical-cv.md)
+<!-- trainee-navigation -->
+[← Previous — Add polygons and oriented boxes to the labeling application](01-polygons.md) · [Next → — Computer Vision syllabus](../../docs/syllabi/cv.md)
+<!-- /trainee-navigation -->
+
+[Development syllabus](../../docs/syllabi/development.md) · [Companion lesson](../../docs/lessons/01-development.md)
 
 ## Start here
 
@@ -98,3 +102,7 @@ mark the required exercise BLOCKED with an owner; it remains required.
 
 [Environment handoff](../../docs/setup/RESEARCH_ENVIRONMENT.md) ·
 [Internal setup](../../docs/setup/GETTING_STARTED_INTERNAL.md)
+
+<!-- trainee-navigation -->
+[← Previous — Add polygons and oriented boxes to the labeling application](01-polygons.md) · [Next → — Computer Vision syllabus](../../docs/syllabi/cv.md)
+<!-- /trainee-navigation -->

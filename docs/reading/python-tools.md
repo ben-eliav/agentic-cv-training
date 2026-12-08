@@ -1,5 +1,9 @@
 # Types, decorators, concurrency and interactive experiments
 
+<!-- trainee-navigation -->
+[← Previous — Writing good code](good-code.md) · [Next → — HTTP, SQL, services and application boundaries](development-interfaces.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A script that processes one image is easy to follow. Once it runs thousands of jobs, it also needs a clear interface, a way to keep track of failures and a reason for any added concurrency. Start by describing what a function accepts and returns. Then consider which surrounding work can be shared, cached or run at the same time.
@@ -159,3 +163,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://www.programiz.com/python-programming/property](https://www.programiz.com/python-programming/property)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Writing good code](good-code.md) · [Next → — HTTP, SQL, services and application boundaries](development-interfaces.md)
+<!-- /trainee-navigation -->

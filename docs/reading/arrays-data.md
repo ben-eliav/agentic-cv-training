@@ -1,5 +1,9 @@
 # NumPy, Pandas, data contracts and visual exploration
 
+<!-- trainee-navigation -->
+[← Previous — Linux, Git, containers and Python foundations](development-foundations.md) · [Next → — Writing good code](good-code.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Imagine a table with one row per tracked vehicle and three measurements per row. Before computing an average, decide whether you want an average for each vehicle or for each measurement across vehicles. The same array can answer either question. Shapes, axes and row identifiers make that decision explicit.
@@ -174,3 +178,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://www.tutorialspoint.com/python_pandas/python_pandas_indexing_and_selecting_data.htm](https://www.tutorialspoint.com/python_pandas/python_pandas_indexing_and_selecting_data.htm)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Linux, Git, containers and Python foundations](development-foundations.md) · [Next → — Writing good code](good-code.md)
+<!-- /trainee-navigation -->

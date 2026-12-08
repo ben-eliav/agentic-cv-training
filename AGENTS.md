@@ -52,7 +52,9 @@ page aloud and revise the parts you wrote that you wouldn't say to a new teammat
   anything a mentor might ask the trainee to show in [Development](docs/syllabi/development.md)
   or the later stage where it is taught.
 - Update the reading lists in the syllabi and regenerate the [chapter index](docs/reading/chapter-index.md)
-  with [the reading renderer](tools/render_reading_markdown.py). When an assignment moves, follow
+  with [the reading renderer](tools/render_reading_markdown.py). If a trainee page moves or the
+  practical work changes order, update the course sequence in the renderer and regenerate the
+  Previous and Next links. When an assignment moves, follow
   the links from README, Start Here, the relevant syllabus, the exercise index and the mentor
   pages. When a reviewer requests a file rename, check the actual path and its inbound links.
   Update the active links and keep a short forwarding page for a moved public entry point when

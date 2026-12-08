@@ -1,5 +1,9 @@
 # Features, RANSAC, warping, optical flow and tracking
 
+<!-- trainee-navigation -->
+[← Previous — Hough voting, cameras, stereo and projective geometry](cv-geometry.md) · [Next → — Classical CV for plates and airborne imagery](../lessons/02-classical-cv.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Two-image stitching](../../labs/research/02-classical-cv.md#task-2-stitch-two-images-from-one-flight).
@@ -124,3 +128,7 @@ Moving along a uniform edge preserves its local appearance. The horizontal inten
 ## From flow to tracks and scene understanding
 
 A tracker associates observations over time. Keep timestamps, frame gaps, association identity and missing detections explicit. Detector errors and identity switches can dominate a downstream motion classifier. A Kalman filter predicts a state and corrects it with a measurement under uncertainty assumptions; association is a separate decision. Evaluate trajectories by source video and inspect occlusion and camera-motion cases. Adjacent frames are correlated examples and must not be randomly divided across train and test.
+
+<!-- trainee-navigation -->
+[← Previous — Hough voting, cameras, stereo and projective geometry](cv-geometry.md) · [Next → — Classical CV for plates and airborne imagery](../lessons/02-classical-cv.md)
+<!-- /trainee-navigation -->

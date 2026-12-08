@@ -1,6 +1,10 @@
 # Rectify a licence plate and stitch two airborne images
 
-[CV syllabus](../../docs/syllabi/cv.md) · [Companion lesson](../../docs/lessons/02-classical-cv.md) · Previous: [First SAM2 service](01b-sam2-service.md) · Next: [Evaluation and ML](03-evaluation-ml.md)
+<!-- trainee-navigation -->
+[← Previous — Classical CV for plates and airborne imagery](../../docs/lessons/02-classical-cv.md) · [Next → — Machine Learning syllabus](../../docs/syllabi/ml.md)
+<!-- /trainee-navigation -->
+
+[CV syllabus](../../docs/syllabi/cv.md) · [Companion lesson](../../docs/lessons/02-classical-cv.md)
 
 ## Start here
 
@@ -50,3 +54,7 @@ independently in the individual session. Keep the saved LPR baseline for the nex
 ## Handoff to ML
 
 Save per-item IDs, original detector outcomes, raw and processed crop references and fallback reasons. Keep detector misses visible in the original manifest for [paired OCR evaluation](03-evaluation-ml.md).
+
+<!-- trainee-navigation -->
+[← Previous — Classical CV for plates and airborne imagery](../../docs/lessons/02-classical-cv.md) · [Next → — Machine Learning syllabus](../../docs/syllabi/ml.md)
+<!-- /trainee-navigation -->

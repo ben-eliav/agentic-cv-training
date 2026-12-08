@@ -1,5 +1,9 @@
 # Classification heads on CNN and Transformer embeddings
 
+<!-- trainee-navigation -->
+[← Previous — Vision Transformers: from image patches to features](dl-vit.md) · [Next → — Detection heads: dense CNNs and DETR-style decoders](dl-detection-head.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A model sees a crop and returns a vector. Your job is to decide whether the crop shows a car, a truck or background. The **backbone** computes the representation. The **head** is the task-specific part that turns that representation into an answer. Start by identifying what one training label refers to. Here it refers to the whole crop.
@@ -69,3 +73,7 @@ A classifier distinguishes trucks and cars on cropped proposals, but misses ever
 Check whether the proposal stage produced usable truck crops in that view. If it did, inspect those crops and their classifier logits. If it did not, retraining the crop classifier cannot fix those misses.
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Vision Transformers: from image patches to features](dl-vit.md) · [Next → — Detection heads: dense CNNs and DETR-style decoders](dl-detection-head.md)
+<!-- /trainee-navigation -->

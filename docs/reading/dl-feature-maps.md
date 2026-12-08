@@ -1,5 +1,9 @@
 # Feature maps: what the backbone keeps
 
+<!-- trainee-navigation -->
+[← Previous — CNNs, receptive fields and efficient architecture families](dl-cnns.md) · [Next → — RNNs, LSTMs, temporal models and video understanding](dl-sequences.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Two aerial tiles contain the same number of cars. In one tile all the cars sit on the left, and in the other they sit on the right. A classifier can give both images the same answer. A detector needs its representation to preserve the difference. A **feature map** gives the model a grid of places to store evidence about what it sees.
@@ -126,3 +130,7 @@ Use the 32 × 32 grid. It has separate spatial entries. The global mean mixes th
 - [CS231n: transfer learning](https://cs231n.github.io/transfer-learning/) and [visualizing CNN activations](https://cs231n.github.io/understanding-cnn/)
 
 - [Yosinski et al.: how transferable are features?](https://yosinski.com/transfer) and [Keras: transfer learning and fine-tuning](https://keras.io/guides/transfer_learning/)
+
+<!-- trainee-navigation -->
+[← Previous — CNNs, receptive fields and efficient architecture families](dl-cnns.md) · [Next → — RNNs, LSTMs, temporal models and video understanding](dl-sequences.md)
+<!-- /trainee-navigation -->

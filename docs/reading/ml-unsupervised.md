@@ -1,5 +1,9 @@
 # PCA, clustering, EM/GMM, t-SNE and UMAP
 
+<!-- trainee-navigation -->
+[← Previous — Trees, forests, AdaBoost, gradient boosting and model combination](ml-trees-ensembles.md) · [Next → — Evaluation and classical ML](../lessons/03-metrics-ml.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 You receive image crops without class labels. Each crop has been converted to a vector of measurements. Can you find related groups, compress the measurements or draw a map that helps you inspect the collection? Those are different goals. The geometry of the vectors determines what structure is available to each method.
@@ -175,3 +179,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://www.kaggle.com/code/vipulgandhi/spectral-clustering-detailed-explanation](https://www.kaggle.com/code/vipulgandhi/spectral-clustering-detailed-explanation)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Trees, forests, AdaBoost, gradient boosting and model combination](ml-trees-ensembles.md) · [Next → — Evaluation and classical ML](../lessons/03-metrics-ml.md)
+<!-- /trainee-navigation -->

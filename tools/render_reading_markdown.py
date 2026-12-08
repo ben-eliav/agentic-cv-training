@@ -1,9 +1,10 @@
-"""Publish the syllabus-backed chapter index and GitHub-readable reading mirrors."""
+"""Publish the chapter index, reading mirrors and trainee page navigation."""
 
 import argparse
 import re
 from html import escape
 from html.parser import HTMLParser
+from os.path import relpath
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
@@ -23,6 +24,41 @@ CHAPTER_LINK = re.compile(r'\[([^\]]+)\]\(\.\./reading/([a-z0-9-]+)\.md\)')
 INDEX_CONTENT = re.compile(
     r'(?<=<!-- chapters:start -->\n).*?(?=\n<!-- chapters:end -->)', re.DOTALL
 )
+MARKDOWN_NAV = re.compile(r'\n\n<!-- trainee-navigation -->\n[^\n]+\n<!-- /trainee-navigation -->')
+HTML_NAV = re.compile(r'\n<nav class="trainee-navigation"[^\n]+</nav>\n')
+TITLE = re.compile(r'^# (.+)$', re.MULTILINE)
+COURSE_ENTRY = (
+    'README.md',
+    'docs/training/START_HERE.md',
+    'docs/TRAINING_INDEX.md',
+    'docs/training/EXERCISE_INDEX.md',
+    'docs/reading/chapter-index.md',
+    'labs/research/00-installations.md',
+)
+STAGE_PRACTICE = {
+    'development': (
+        'docs/setup/GETTING_STARTED_INTERNAL.md',
+        'docs/lessons/01-development.md',
+        'docs/reading/legacy-shape-rendering.md',
+        'labs/research/01-python-manual.md',
+        'docs/reference/SKILLS_STAGE1.md',
+        'labs/research/01-polygons.md',
+        'labs/research/01b-sam2-service.md',
+    ),
+    'cv': ('docs/lessons/02-classical-cv.md', 'labs/research/02-classical-cv.md'),
+    'ml': ('docs/lessons/03-metrics-ml.md', 'labs/research/03-evaluation-ml.md'),
+    'deep': (
+        'docs/lessons/04-torch.md',
+        'labs/research/04-oriented-detection.md',
+        'docs/lessons/05-clouds.md',
+        'labs/research/04-clouds.md',
+        'docs/lessons/07-open-models.md',
+        'docs/lessons/06-video.md',
+        'labs/research/05-video.md',
+        'labs/research/05b-rabbitmq-sam3-detector.md',
+        'labs/research/06-handover.md',
+    ),
+}
 
 
 class Node:
@@ -175,29 +211,35 @@ def render(node):
     return content
 
 
-def chapter_index(source):
+def syllabus_topics(syllabus):
+    reading = syllabus.read_text().partition('## Topics and local reading\n')[2]
+    table = reading.partition('\n## ')[0]
+    topics = []
+    for row in table.splitlines():
+        if not row.startswith('|'):
+            continue
+        _, topic, reading_cell, *_ = row.split('|')
+        topic = topic.strip()
+        if topic == 'Topic' or reading_cell.strip().startswith('---'):
+            continue
+        links = CHAPTER_LINK.findall(reading_cell)
+        if not links:
+            raise ValueError(f'{syllabus.name}: no local chapter linked for {topic}')
+        topics.append((topic, links))
+    if not topics:
+        raise ValueError(f'{syllabus.name}: no topics and local reading table')
+    return topics
+
+
+def chapter_index(source, topics_by_stage):
     sections = []
     for slug, title in STAGES:
-        syllabus = SYLLABI / f'{slug}.md'
-        reading = syllabus.read_text().partition('## Topics and local reading\n')[2]
-        table = reading.partition('\n## ')[0]
         rows = []
-        for row in table.splitlines():
-            if not row.startswith('|'):
-                continue
-            _, topic, reading_cell, *_ = row.split('|')
-            topic = topic.strip()
-            if topic == 'Topic' or reading_cell.strip().startswith('---'):
-                continue
-            links = CHAPTER_LINK.findall(reading_cell)
-            if not links:
-                raise ValueError(f'{syllabus.name}: no local chapter linked for {topic}')
+        for topic, links in topics_by_stage[slug]:
             chapters = ' · '.join(
                 f'<a href="{chapter}.html">{escape(label)}</a>' for label, chapter in links
             )
             rows.append(f'<tr><td>{escape(topic)}</td><td>{chapters}</td></tr>')
-        if not rows:
-            raise ValueError(f'{syllabus.name}: no topics and local reading table')
         sections.extend([
             f'<h2>{title}</h2>',
             f'<p><a href="../syllabi/{slug}.md">{title} syllabus</a></p>',
@@ -212,6 +254,63 @@ def chapter_index(source):
     if count != 1:
         raise ValueError(f'{CHAPTER_INDEX}.html must contain one chapter index block')
     return updated
+
+
+def course_neighbors(topics_by_stage):
+    pages = {ROOT / path: None for path in COURSE_ENTRY}
+    for slug, stage in STAGES:
+        pages[SYLLABI / f'{slug}.md'] = f'{stage} syllabus'
+        pages[READING / f'{slug}.md'] = f'{stage} course videos and reading'
+        for _, chapters in topics_by_stage[slug]:
+            for label, chapter in chapters:
+                pages.setdefault(READING / f'{chapter}.md', label)
+        pages.update((ROOT / path, None) for path in STAGE_PRACTICE[slug])
+    titled_pages = [(path, title or TITLE.search(path.read_text())[1]) for path, title in pages.items()]
+    with_endpoints = [None, *titled_pages, None]
+    return {
+        path: (with_endpoints[index - 1], with_endpoints[index + 1])
+        for index, (path, _) in enumerate(titled_pages, start=1)
+    }
+
+
+def navigation_links(path, neighbors):
+    previous, following = neighbors[path.with_suffix('.md')]
+    for label, direction, page in (
+        ('← Previous', 'prev', previous),
+        ('Next →', 'next', following),
+    ):
+        if page is not None:
+            target, title = page
+            if path.suffix == '.html' and target.parent == READING:
+                target = target.with_suffix('.html')
+            yield f'{label} — {title}', relpath(target, path.parent), direction
+
+
+def html_navigation(path, source, neighbors):
+    source = HTML_NAV.sub('', source)
+    if path.with_suffix('.md') not in neighbors:
+        return source
+    links = ' '.join(
+        f'<a rel="{direction}" href="{escape(target)}">{escape(label)}</a>'
+        for label, target, direction in navigation_links(path, neighbors)
+    )
+    nav = f'<nav class="trainee-navigation" aria-label="Previous and next pages">{links}</nav>'
+    # A real newline around the generated block allows replacement in one-line HTML sources too.
+    return source.replace('</h1>', f'</h1>\n{nav}\n', 1).replace(
+        '</main>', f'\n{nav}\n</main>', 1
+    )
+
+
+def markdown_navigation(path, source, neighbors):
+    if path not in neighbors:
+        return source
+    source = MARKDOWN_NAV.sub('', source)
+    links = ' · '.join(
+        f'[{label}]({target})' for label, target, _ in navigation_links(path, neighbors)
+    )
+    nav = f'<!-- trainee-navigation -->\n{links}\n<!-- /trainee-navigation -->'
+    title_end = TITLE.search(source).end()
+    return f'{source[:title_end]}\n\n{nav}{source[title_end:].rstrip()}\n\n{nav}\n'
 
 
 def convert(path, source):
@@ -233,34 +332,39 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
+    topics = {slug: syllabus_topics(SYLLABI / f'{slug}.md') for slug, _ in STAGES}
+    neighbors = course_neighbors(topics)
     stale = []
+
+    def update(path, content):
+        if path.exists() and path.read_text() == content:
+            return
+        if args.check:
+            stale.append(str(path.relative_to(ROOT)))
+        else:
+            path.write_text(content)
+
+    for path in neighbors:
+        if path.parent != READING:
+            update(path, markdown_navigation(path, path.read_text(), neighbors))
     for path in sorted(READING.glob('*.html')):
         if path.name == 'index.html':
             # The old URLs have their own short forwarding pages.
             continue
         source = path.read_text()
         if path.stem == CHAPTER_INDEX:
-            updated = chapter_index(source)
-            if updated != source:
-                if args.check:
-                    stale.append(str(path.relative_to(ROOT)))
-                else:
-                    path.write_text(updated)
-            source = updated
+            source = chapter_index(source, topics)
+        source = html_navigation(path, source, neighbors)
+        update(path, source)
         target = path.with_suffix('.md')
-        content = convert(path, source)
-        if args.check:
-            if not target.exists() or target.read_text() != content:
-                stale.append(str(target.relative_to(ROOT)))
-        else:
-            target.write_text(content)
+        update(target, markdown_navigation(target, convert(path, source), neighbors))
     if stale:
         raise SystemExit(
-            'Regenerate the chapter index and reading mirrors: '
+            'Regenerate the chapter index, reading mirrors and trainee navigation: '
             'python tools/render_reading_markdown.py\n' + '\n'.join(stale)
         )
     action = 'verified' if args.check else 'generated'
-    print(f'Chapter index and reading mirrors {action}.')
+    print(f'Chapter index, reading mirrors and trainee navigation {action}.')
 
 
 if __name__ == '__main__':

@@ -1,5 +1,9 @@
 # 3 · Machine learning and evaluation
 
+<!-- trainee-navigation -->
+[← Previous — Rectify a licence plate and stitch two airborne images](../../labs/research/02-classical-cv.md) · [Next → — Machine Learning course videos and reading](../reading/ml.md)
+<!-- /trainee-navigation -->
+
 [Training index](../TRAINING_INDEX.md)
 
 Learn how to tell whether a change actually helped. You'll compare results before and
@@ -33,3 +37,7 @@ See [course videos](../reading/ml.md#videos-and-course-selection).
 Session 1: estimation, model choice, leakage and bias. Session 2: metric hand calculation, comparison uncertainty and error analysis; probe unsupervised assumptions and explain an alternative model. The mentor selects deeper chains from the existing question bank.
 
 The mentor continues using the existing theory questions. Understanding is assessed, not reading completion.
+
+<!-- trainee-navigation -->
+[← Previous — Rectify a licence plate and stitch two airborne images](../../labs/research/02-classical-cv.md) · [Next → — Machine Learning course videos and reading](../reading/ml.md)
+<!-- /trainee-navigation -->

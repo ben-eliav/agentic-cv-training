@@ -1,5 +1,9 @@
 # Signals, filters, edges and Fourier analysis
 
+<!-- trainee-navigation -->
+[← Previous — Computer Vision course videos and reading](cv.md) · [Next → — Hough voting, cameras, stereo and projective geometry](cv-geometry.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A camera turns a scene into a grid of pixel values. A bright spot on a dark patch may come from a real detail or from noise. A filter changes a pixel using other pixels around it, so the rule that combines them determines which details survive.
@@ -156,3 +160,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_tutorials.html](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_tutorials.html)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Computer Vision course videos and reading](cv.md) · [Next → — Hough voting, cameras, stereo and projective geometry](cv-geometry.md)
+<!-- /trainee-navigation -->

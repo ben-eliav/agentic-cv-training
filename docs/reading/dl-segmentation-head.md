@@ -1,5 +1,9 @@
 # Segmentation heads: feature grids, skip connections and mask queries
 
+<!-- trainee-navigation -->
+[← Previous — Detection heads: dense CNNs and DETR-style decoders](dl-detection-head.md) · [Next → — Deep learning intuition: find the bottleneck](dl-intuition.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A cloud mask should follow the boundary of a cloud. A scene-level embedding can say clouds are present. To draw the boundary, the head needs a feature grid that preserves which parts of the image contributed the evidence. Segmentation architectures differ in how they recover spatial detail and in what they predict at each location.
@@ -101,3 +105,7 @@ The mask query is compared with a spatial grid of distinct pixel features. Its s
 </details>
 
 Primary sources: [U-Net](https://arxiv.org/abs/1505.04597) and [Mask2Former](https://arxiv.org/abs/2112.01527).
+
+<!-- trainee-navigation -->
+[← Previous — Detection heads: dense CNNs and DETR-style decoders](dl-detection-head.md) · [Next → — Deep learning intuition: find the bottleneck](dl-intuition.md)
+<!-- /trainee-navigation -->

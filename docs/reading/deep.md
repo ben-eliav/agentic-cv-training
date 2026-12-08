@@ -1,5 +1,9 @@
 # 4 · Deep learning, open models and video
 
+<!-- trainee-navigation -->
+[← Previous — Deep Learning syllabus](../syllabi/deep.md) · [Next → — Neural networks, backpropagation, optimization and reliable training](dl-training.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 **Reading is for you; page completion is optional.** If you can explain the concepts and answer the mentor's questions yourself, that is enough. Use these pages and the course videos to deepen understanding during the exercises with your approved agent. [Learning route and manual-work boundaries](chapter-index.md).
@@ -167,3 +171,7 @@ Complete historical handouts are preserved locally with their reading links redi
 ## Source limitations
 
 The archive names internal items YOSO, pSp, FUN, Bukch/Bukchin, Penta-AI, Clipster and the internal Ron Korin book without sufficient identifiers or supplied contents. Their identities/full text cannot be verified from those names alone. They remain recorded in [source coverage](sources.md#unresolved-internal-material); no substitute paper or internal walkthrough has been invented. General theory around them is available above.
+
+<!-- trainee-navigation -->
+[← Previous — Deep Learning syllabus](../syllabi/deep.md) · [Next → — Neural networks, backpropagation, optimization and reliable training](dl-training.md)
+<!-- /trainee-navigation -->

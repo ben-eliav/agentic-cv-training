@@ -1,5 +1,9 @@
 # 3 · Machine learning and evaluation
 
+<!-- trainee-navigation -->
+[← Previous — Machine Learning syllabus](../syllabi/ml.md) · [Next → — Learning paradigms, probability, estimation and linear models](ml-foundations.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 **Reading is for you; page completion is optional.** If you can explain the concepts and answer the mentor's questions yourself, that is enough. Use these pages and the course videos to deepen understanding during the exercises with your approved agent. [Learning route and manual-work boundaries](chapter-index.md).
@@ -67,3 +71,7 @@ Complete historical handouts are preserved locally with their reading links redi
 - [Original team metrics notes](legacy-metrics.md)
 
 - [Original broad ML topic checklist](legacy-hundred-page-topics.md)
+
+<!-- trainee-navigation -->
+[← Previous — Machine Learning syllabus](../syllabi/ml.md) · [Next → — Learning paradigms, probability, estimation and linear models](ml-foundations.md)
+<!-- /trainee-navigation -->

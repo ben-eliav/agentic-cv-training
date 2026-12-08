@@ -1,5 +1,9 @@
 # Stage 0 · Set up your workspace
 
+<!-- trainee-navigation -->
+[← Previous — Chapter index](../../docs/reading/chapter-index.md) · [Next → — Development syllabus](../../docs/syllabi/development.md)
+<!-- /trainee-navigation -->
+
 A pod is where your code runs on the team's OpenShift cluster. The team has a template called
 **devbox** that creates a personal development workspace for you. You'll use VS Code on your
 computer and run your code in the devbox.
@@ -13,3 +17,7 @@ computer and run your code in the devbox.
 
 See [what to ask your team for](../../docs/setup/GETTING_STARTED_INTERNAL.md#stage-0-set-up-your-workspace).
 When VS Code connects and OMP opens, start [Stage 1 · Development](../../docs/syllabi/development.md#practical-work).
+
+<!-- trainee-navigation -->
+[← Previous — Chapter index](../../docs/reading/chapter-index.md) · [Next → — Development syllabus](../../docs/syllabi/development.md)
+<!-- /trainee-navigation -->

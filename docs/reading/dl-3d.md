@@ -1,5 +1,9 @@
 # 3D vision, depth, reconstruction and learned scene representations
 
+<!-- trainee-navigation -->
+[← Previous — Autoencoders, VAEs, ELBO, GANs and diffusion](dl-generative.md) · [Next → — CLIP, VLMs, open-vocabulary detection and open-model use](dl-vision-language.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A camera records where a point appears in its image, and several points at different distances can appear in the same place. A second viewpoint can supply information about distance. To understand when it helps, start with the geometry of projecting a 3D point into each camera.
@@ -127,3 +131,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://cs231n.stanford.edu/slides/2025/lecture_15.pdf](https://cs231n.stanford.edu/slides/2025/lecture_15.pdf)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Autoencoders, VAEs, ELBO, GANs and diffusion](dl-generative.md) · [Next → — CLIP, VLMs, open-vocabulary detection and open-model use](dl-vision-language.md)
+<!-- /trainee-navigation -->

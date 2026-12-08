@@ -1,5 +1,9 @@
 # RNNs, LSTMs, temporal models and video understanding
 
+<!-- trainee-navigation -->
+[← Previous — Feature maps: what the backbone keeps](dl-feature-maps.md) · [Next → — The Transformer: from translation to self-attention](dl-attention.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Ordinary-camera video](../../labs/research/05-video.md).
@@ -135,3 +139,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://cs231n.stanford.edu/slides/2025/lecture_7.pdf](https://cs231n.stanford.edu/slides/2025/lecture_7.pdf)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Feature maps: what the backbone keeps](dl-feature-maps.md) · [Next → — The Transformer: from translation to self-attention](dl-attention.md)
+<!-- /trainee-navigation -->

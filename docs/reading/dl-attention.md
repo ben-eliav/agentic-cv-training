@@ -1,5 +1,9 @@
 # The Transformer: from translation to self-attention
 
+<!-- trainee-navigation -->
+[← Previous — RNNs, LSTMs, temporal models and video understanding](dl-sequences.md) · [Next → — Vision Transformers: from image patches to features](dl-vit.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A model reading a sentence or a picture receives a collection of input units. A word may depend on another word far away, and one image patch may need context from another part of the scene. Attention computes a different weighted combination of available information for each position.
@@ -239,3 +243,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://lilianweng.github.io/posts/2018-06-24-attention/](https://lilianweng.github.io/posts/2018-06-24-attention/)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — RNNs, LSTMs, temporal models and video understanding](dl-sequences.md) · [Next → — Vision Transformers: from image patches to features](dl-vit.md)
+<!-- /trainee-navigation -->

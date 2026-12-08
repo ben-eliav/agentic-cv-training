@@ -1,5 +1,9 @@
 # Practical work and exercise index
 
+<!-- trainee-navigation -->
+[← Previous — Training index](../TRAINING_INDEX.md) · [Next → — Chapter index](../reading/chapter-index.md)
+<!-- /trainee-navigation -->
+
 [Start here](START_HERE.md) · [Training index](../TRAINING_INDEX.md)
 
 ## Assignments in order
@@ -47,3 +51,7 @@ time with your mentor to run, evaluate and present the baseline.
 Record unattended agent work, builds and training as waiting time. If you study during a
 run, count that time once as study. Track active work, corrections, study, waiting and
 when you start and finish.
+
+<!-- trainee-navigation -->
+[← Previous — Training index](../TRAINING_INDEX.md) · [Next → — Chapter index](../reading/chapter-index.md)
+<!-- /trainee-navigation -->

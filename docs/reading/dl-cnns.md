@@ -1,5 +1,9 @@
 # CNNs, receptive fields and efficient architecture families
 
+<!-- trainee-navigation -->
+[← Previous — Neural networks, backpropagation, optimization and reliable training](dl-training.md) · [Next → — Feature maps: what the backbone keeps](dl-feature-maps.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 An image is a grid of numbers. A useful pattern, such as a bright edge or a wheel-shaped region, can occur at many positions in that grid. A convolution applies the same learned local calculation at different positions. Stacking those calculations changes how far each output can see and how densely outputs are sampled.
@@ -157,3 +161,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://distill.pub/2019/computing-receptive-fields/](https://distill.pub/2019/computing-receptive-fields/)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Neural networks, backpropagation, optimization and reliable training](dl-training.md) · [Next → — Feature maps: what the backbone keeps](dl-feature-maps.md)
+<!-- /trainee-navigation -->

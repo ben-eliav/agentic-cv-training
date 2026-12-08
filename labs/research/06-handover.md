@@ -1,6 +1,10 @@
 # Hand over a reproducible video inference path
 
-[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/06-video.md) · Previous: [RabbitMQ/SAM3](05b-rabbitmq-sam3-detector.md) · [What to show in review](../../docs/training/START_HERE.md#when-youre-ready-to-show-your-work)
+<!-- trainee-navigation -->
+[← Previous — Label a video batch with SAM3, then train one detector](05b-rabbitmq-sam3-detector.md)
+<!-- /trainee-navigation -->
+
+[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/06-video.md) · [What to show in review](../../docs/training/START_HERE.md#when-youre-ready-to-show-your-work)
 
 ## Start here
 
@@ -38,3 +42,7 @@ a local container alone does not establish that deployment works.
 Use the two planned 40-minute handover windows. Explain the implementation, predict a new result,
 investigate a bounded failure and show that a peer can reproduce the path from the supplied
 material. Syntax memorization and building another CI/CD pipeline are not assessment goals.
+
+<!-- trainee-navigation -->
+[← Previous — Label a video batch with SAM3, then train one detector](05b-rabbitmq-sam3-detector.md)
+<!-- /trainee-navigation -->
