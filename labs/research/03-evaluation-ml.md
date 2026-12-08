@@ -1,6 +1,10 @@
 # Evaluate a change and train two small classical models
 
-[ML syllabus](../../docs/syllabi/ml.md) · [Companion lesson](../../docs/lessons/03-metrics-ml.md) · Previous: [Classical CV](02-classical-cv.md) · Next: [Oriented detection](04-oriented-detection.md)
+<!-- trainee-navigation -->
+[← Previous — Evaluation and classical ML](../../docs/lessons/03-metrics-ml.md) · [Next → — Deep Learning syllabus](../../docs/syllabi/deep.md)
+<!-- /trainee-navigation -->
+
+[ML syllabus](../../docs/syllabi/ml.md) · [Companion lesson](../../docs/lessons/03-metrics-ml.md)
 
 ## Start here
 
@@ -61,3 +65,7 @@ and fresh-load inference example.
 
 Use the agent to challenge possible leakage or confounding, then check its argument against a
 source or a small example. The individual theory explanation is separate from the MR review.
+
+<!-- trainee-navigation -->
+[← Previous — Evaluation and classical ML](../../docs/lessons/03-metrics-ml.md) · [Next → — Deep Learning syllabus](../../docs/syllabi/deep.md)
+<!-- /trainee-navigation -->

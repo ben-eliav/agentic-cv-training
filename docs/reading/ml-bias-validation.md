@@ -1,5 +1,9 @@
 # Bias, variance, dataset shift and trustworthy validation
 
+<!-- trainee-navigation -->
+[← Previous — Learning paradigms, probability, estimation and linear models](ml-foundations.md) · [Next → — Classification, detection, regression, ranking and selective prediction](ml-metrics.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Evaluation and ML](../../labs/research/03-evaluation-ml.md).
@@ -175,3 +179,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://medium.com/data-science/understanding-the-bias-variance-tradeoff-165e6942b229](https://medium.com/data-science/understanding-the-bias-variance-tradeoff-165e6942b229)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Learning paradigms, probability, estimation and linear models](ml-foundations.md) · [Next → — Classification, detection, regression, ranking and selective prediction](ml-metrics.md)
+<!-- /trainee-navigation -->

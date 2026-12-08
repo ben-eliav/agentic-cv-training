@@ -1,5 +1,9 @@
 # 2 · Classical computer vision
 
+<!-- trainee-navigation -->
+[← Previous — Add SAM2-assisted annotation and deploy your first service](../../labs/research/01b-sam2-service.md) · [Next → — Computer Vision course videos and reading](../reading/cv.md)
+<!-- /trainee-navigation -->
+
 [Training index](../TRAINING_INDEX.md)
 
 Learn what you can do with an image before you train a model. You'll straighten a tilted
@@ -33,3 +37,7 @@ Retained UD810 / CS4495 selection: units 1, 2, 3, 4, 6, 7A, 9A and 9B.
 Session 1: filters/Hough and a new toy derivation. Session 2: geometry, matching, warping and a difficult image pair; include flow/stereo reasoning even when the main implementation uses homography.
 
 The mentor continues using the existing theory questions. Understanding is assessed, not reading completion.
+
+<!-- trainee-navigation -->
+[← Previous — Add SAM2-assisted annotation and deploy your first service](../../labs/research/01b-sam2-service.md) · [Next → — Computer Vision course videos and reading](../reading/cv.md)
+<!-- /trainee-navigation -->

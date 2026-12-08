@@ -1,6 +1,10 @@
 # Upgrade the detector to oriented boxes
 
-[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/04-torch.md) · Previous: [Evaluation and ML](03-evaluation-ml.md) · Next: [Cloud segmentation](04-clouds.md)
+<!-- trainee-navigation -->
+[← Previous — Training and inference fundamentals](../../docs/lessons/04-torch.md) · [Next → — Cloud segmentation as an operational decision](../../docs/lessons/05-clouds.md)
+<!-- /trainee-navigation -->
+
+[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/04-torch.md)
 
 ## Start here
 
@@ -41,3 +45,7 @@ Compare overlap, orientation and the practical consequence for interpreting the 
 [Detection heads](../../docs/reading/dl-detection-head.md) ·
 [Optimization and reliable training](../../docs/reading/dl-training.md) ·
 [Metrics](../../docs/reading/ml-metrics.md)
+
+<!-- trainee-navigation -->
+[← Previous — Training and inference fundamentals](../../docs/lessons/04-torch.md) · [Next → — Cloud segmentation as an operational decision](../../docs/lessons/05-clouds.md)
+<!-- /trainee-navigation -->

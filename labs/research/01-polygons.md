@@ -1,6 +1,10 @@
 # Add polygons and oriented boxes to the labeling application
 
-[Development syllabus](../../docs/syllabi/development.md) · [Companion lesson](../../docs/lessons/01-development.md) · Previous: [Matt Pocock skills lab](../../docs/reference/SKILLS_STAGE1.md) · Next: [First SAM2 service](01b-sam2-service.md)
+<!-- trainee-navigation -->
+[← Previous — Stage 1 · Practice the Matt Pocock skills](../../docs/reference/SKILLS_STAGE1.md) · [Next → — Add SAM2-assisted annotation and deploy your first service](01b-sam2-service.md)
+<!-- /trainee-navigation -->
+
+[Development syllabus](../../docs/syllabi/development.md) · [Companion lesson](../../docs/lessons/01-development.md)
 
 ## Start here
 
@@ -41,3 +45,7 @@ Its separate initial allocation is 16 hours.
 
 [Labeling data](../../docs/reference/DATASETS.md#labeling-application) ·
 [Acquisition steps](../../docs/reference/DATASETS.md#acquire-a-working-subset)
+
+<!-- trainee-navigation -->
+[← Previous — Stage 1 · Practice the Matt Pocock skills](../../docs/reference/SKILLS_STAGE1.md) · [Next → — Add SAM2-assisted annotation and deploy your first service](01b-sam2-service.md)
+<!-- /trainee-navigation -->

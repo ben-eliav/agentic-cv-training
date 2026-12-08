@@ -1,5 +1,9 @@
 # Training index
 
+<!-- trainee-navigation -->
+[← Previous — Start here](training/START_HERE.md) · [Next → — Practical work and exercise index](training/EXERCISE_INDEX.md)
+<!-- /trainee-navigation -->
+
 [Start here](training/START_HERE.md) · [Practical work and exercise index](training/EXERCISE_INDEX.md) · [Chapter index](reading/chapter-index.md)
 
 New to the repo? [Set up a place to work](../labs/research/00-installations.md), then start with
@@ -23,3 +27,7 @@ used before.
 | **Total first-pass range** | | **52–80 h** | **32–50 h** |
 
 [Setup help](setup/README.md) · [Technical reference](reference/README.md) · [Mentor planning](mentor/CURRICULUM.md)
+
+<!-- trainee-navigation -->
+[← Previous — Start here](training/START_HERE.md) · [Next → — Practical work and exercise index](training/EXERCISE_INDEX.md)
+<!-- /trainee-navigation -->

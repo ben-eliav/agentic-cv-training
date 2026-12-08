@@ -1,5 +1,9 @@
 # Guided setup in the internal network
 
+<!-- trainee-navigation -->
+[← Previous — HTTP, SQL, services and application boundaries](../reading/development-interfaces.md) · [Next → — Development in a research monorepo](../lessons/01-development.md)
+<!-- /trainee-navigation -->
+
 ## Stage 0: set up your workspace
 
 Follow the [workspace checklist](../../labs/research/00-installations.md). Ask for the approved
@@ -219,3 +223,7 @@ runner administration and an advanced YAML/CI course are not required.
 
 Complete blocked items with the mentor. A documented access failure is not a research-knowledge
 failure, and it is not a pass of an unrun integration check.
+
+<!-- trainee-navigation -->
+[← Previous — HTTP, SQL, services and application boundaries](../reading/development-interfaces.md) · [Next → — Development in a research monorepo](../lessons/01-development.md)
+<!-- /trainee-navigation -->

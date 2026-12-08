@@ -1,5 +1,9 @@
 # Embeddings, VLMs and open-vocabulary detection
 
+<!-- trainee-navigation -->
+[← Previous — Cloud segmentation research project](../../labs/research/04-clouds.md) · [Next → — Video representations and consumer questions](06-video.md)
+<!-- /trainee-navigation -->
+
 [Deep Learning syllabus](../syllabi/deep.md) · [Ordinary-camera video](../../labs/research/05-video.md)
 
 This short lesson supplements that route; reading completion is optional when understanding is demonstrated.
@@ -139,3 +143,7 @@ Read the indicated excerpts within the two-hour cap, not entire repositories or 
   one multimodal input/generation example; trace the processor and actual image/frame input.
 - [Transformers offline installation](https://huggingface.co/docs/transformers/installation):
   only the offline/local-files section. Mirror approved excerpts internally before the cohort.
+
+<!-- trainee-navigation -->
+[← Previous — Cloud segmentation research project](../../labs/research/04-clouds.md) · [Next → — Video representations and consumer questions](06-video.md)
+<!-- /trainee-navigation -->

@@ -1,5 +1,9 @@
 # 2 · Classical computer vision
 
+<!-- trainee-navigation -->
+[← Previous — Computer Vision syllabus](../syllabi/cv.md) · [Next → — Signals, filters, edges and Fourier analysis](cv-filtering.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 **Reading is for you; page completion is optional.** If you can explain the concepts and answer the mentor's questions yourself, that is enough. Use these pages and the course videos to deepen understanding during the exercises with your approved agent. [Learning route and manual-work boundaries](chapter-index.md).
@@ -52,3 +56,7 @@ The mentor keeps the existing theory questions and probes your reasoning with a 
 Complete historical handouts are preserved locally with their reading links redirected. Historical project requirements are not added to the current workload.
 
 - [Original 2025 program outline](legacy-outline.md)
+
+<!-- trainee-navigation -->
+[← Previous — Computer Vision syllabus](../syllabi/cv.md) · [Next → — Signals, filters, edges and Fourier analysis](cv-filtering.md)
+<!-- /trainee-navigation -->

@@ -1,6 +1,10 @@
 # Stage 1 · Draw pandas with Python
 
-[Development syllabus](../../docs/syllabi/development.md) · [Companion lesson](../../docs/lessons/01-development.md) · Previous: [Prepare for Development](../../docs/setup/GETTING_STARTED_INTERNAL.md#stage-1-prepare-for-development) · Next: [Matt Pocock skills](../../docs/reference/SKILLS_STAGE1.md)
+<!-- trainee-navigation -->
+[← Previous — Original shape-rendering exercise](../../docs/reading/legacy-shape-rendering.md) · [Next → — Stage 1 · Practice the Matt Pocock skills](../../docs/reference/SKILLS_STAGE1.md)
+<!-- /trainee-navigation -->
+
+[Development syllabus](../../docs/syllabi/development.md) · [Companion lesson](../../docs/lessons/01-development.md)
 
 ## Start here
 
@@ -42,3 +46,7 @@ Submit the required code and drawings with a short run instruction. At review:
 
 Review covers modularity, readability and correctness. No model-training or agent-use report is
 required. After review, move on to [Matt Pocock skills](../../docs/reference/SKILLS_STAGE1.md).
+
+<!-- trainee-navigation -->
+[← Previous — Original shape-rendering exercise](../../docs/reading/legacy-shape-rendering.md) · [Next → — Stage 1 · Practice the Matt Pocock skills](../../docs/reference/SKILLS_STAGE1.md)
+<!-- /trainee-navigation -->

@@ -1,5 +1,9 @@
 # Classical CV for plates and airborne imagery
 
+<!-- trainee-navigation -->
+[← Previous — Features, RANSAC, warping, optical flow and tracking](../reading/cv-matching-motion.md) · [Next → — Rectify a licence plate and stitch two airborne images](../../labs/research/02-classical-cv.md)
+<!-- /trainee-navigation -->
+
 [CV syllabus](../syllabi/cv.md) · [Plate rectification and stitching](../../labs/research/02-classical-cv.md)
 
 This short lesson supplements that route; reading completion is optional when understanding is demonstrated.
@@ -54,3 +58,7 @@ claim geospatial accuracy without reference-system checks and independent measur
 
 Self-check: intersect known lines, map a point forward/backward and explain a parallax counterexample.
 Two-image stitching is required; extending to more images requires explicit mentor approval.
+
+<!-- trainee-navigation -->
+[← Previous — Features, RANSAC, warping, optical flow and tracking](../reading/cv-matching-motion.md) · [Next → — Rectify a licence plate and stitch two airborne images](../../labs/research/02-classical-cv.md)
+<!-- /trainee-navigation -->

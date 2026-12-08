@@ -1,5 +1,9 @@
 # CLIP, VLMs, open-vocabulary detection and open-model use
 
+<!-- trainee-navigation -->
+[← Previous — 3D vision, depth, reconstruction and learned scene representations](dl-3d.md) · [Next → — Vector search, quantization, RAG and retrieval evaluation](dl-retrieval.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Suppose someone wants to search images using a phrase such as “red car near a roundabout.” A system may rank images by similarity to the phrase, answer a question about a selected image or return a region containing the object. These outputs require different evidence. Start with how an image and a phrase can be compared at all.
@@ -151,3 +155,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://cs231n.stanford.edu/slides/2025/lecture_16.pdf](https://cs231n.stanford.edu/slides/2025/lecture_16.pdf)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — 3D vision, depth, reconstruction and learned scene representations](dl-3d.md) · [Next → — Vector search, quantization, RAG and retrieval evaluation](dl-retrieval.md)
+<!-- /trainee-navigation -->

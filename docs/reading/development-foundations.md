@@ -1,5 +1,9 @@
 # Linux, Git, containers and Python foundations
 
+<!-- trainee-navigation -->
+[← Previous — Development course videos and reading](development.md) · [Next → — NumPy, Pandas, data contracts and visual exploration](arrays-data.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 You have a Python program that reads shapes from a file and writes an image. Another researcher checks out the same code and gets a file error. To reproduce the run, you need to identify the current directory, interpreter, packages and mounted data that surround the code. This chapter follows those pieces from a local process to a container.
@@ -149,3 +153,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://www.tutorialspoint.com/unix/index.htm](https://www.tutorialspoint.com/unix/index.htm)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Development course videos and reading](development.md) · [Next → — NumPy, Pandas, data contracts and visual exploration](arrays-data.md)
+<!-- /trainee-navigation -->

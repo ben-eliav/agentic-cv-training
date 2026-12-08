@@ -1,5 +1,9 @@
 # 1 · Development
 
+<!-- trainee-navigation -->
+[← Previous — Development syllabus](../syllabi/development.md) · [Next → — Linux, Git, containers and Python foundations](development-foundations.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 **Reading is for you; page completion is optional.** If you can explain the concepts and answer the mentor's questions yourself, that is enough. Use these pages and the course videos to deepen understanding during the exercises with your approved agent. [Learning route and manual-work boundaries](chapter-index.md).
@@ -63,3 +67,7 @@ Complete historical handouts are preserved locally with their reading links redi
 - [Original shape-rendering exercise](legacy-shape-rendering.md)
 
 - [Original Boids exercise](legacy-boids.md)
+
+<!-- trainee-navigation -->
+[← Previous — Development syllabus](../syllabi/development.md) · [Next → — Linux, Git, containers and Python foundations](development-foundations.md)
+<!-- /trainee-navigation -->

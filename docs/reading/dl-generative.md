@@ -1,5 +1,9 @@
 # Autoencoders, VAEs, ELBO, GANs and diffusion
 
+<!-- trainee-navigation -->
+[← Previous — Self-supervision, contrastive learning, DINO and transferable embeddings](dl-self-supervision.md) · [Next → — 3D vision, depth, reconstruction and learned scene representations](dl-3d.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A classifier can choose a label for an image. A generative model can produce or assign probability to possible observations, sometimes conditioned on an input. Think of an old photograph with a blurry region. There may be several plausible clear images behind the same observed pixels. That ambiguity makes it important to ask what the model learned to produce.
@@ -141,3 +145,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://yunfanj.com/blog/2021/01/11/ELBO.html](https://yunfanj.com/blog/2021/01/11/ELBO.html)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Self-supervision, contrastive learning, DINO and transferable embeddings](dl-self-supervision.md) · [Next → — 3D vision, depth, reconstruction and learned scene representations](dl-3d.md)
+<!-- /trainee-navigation -->

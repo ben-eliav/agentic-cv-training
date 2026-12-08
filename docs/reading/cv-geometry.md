@@ -1,5 +1,9 @@
 # Hough voting, cameras, stereo and projective geometry
 
+<!-- trainee-navigation -->
+[← Previous — Signals, filters, edges and Fourier analysis](cv-filtering.md) · [Next → — Features, RANSAC, warping, optical flow and tracking](cv-matching-motion.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Plate rectification](../../labs/research/02-classical-cv.md#task-1-rectify-a-plate-before-recognition).
@@ -124,3 +128,7 @@ Depth is fB/d. Holding focal length and baseline fixed while halving disparity d
 ## Reading an airborne alignment
 
 An unblended overlay can be more informative than a finished panorama. In the two-image stitching assignment, residuals distributed across the overlap help distinguish a local matching failure from a global model mismatch. Roads and roofs behaving differently suggest parallax; a uniformly reversed displacement suggests checking the transform direction. The same visual symptom can therefore lead to very different repairs.
+
+<!-- trainee-navigation -->
+[← Previous — Signals, filters, edges and Fourier analysis](cv-filtering.md) · [Next → — Features, RANSAC, warping, optical flow and tracking](cv-matching-motion.md)
+<!-- /trainee-navigation -->

@@ -1,5 +1,9 @@
 # Trees, forests, AdaBoost, gradient boosting and model combination
 
+<!-- trainee-navigation -->
+[← Previous — Naive Bayes, Gaussian discriminants, KNN and kernels](ml-generative-neighbors.md) · [Next → — PCA, clustering, EM/GMM, t-SNE and UMAP](ml-unsupervised.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Suppose a detector has proposed many vehicle boxes. For each box you have a score, an estimated size and a label saying whether the box is correct. A decision tree learns a sequence of questions about those features. Combining several trees can change the stability and errors of the resulting predictions. Start with one split so that the combination has something concrete to build on.
@@ -161,3 +165,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://www.nvidia.com/en-eu/glossary/xgboost/](https://www.nvidia.com/en-eu/glossary/xgboost/)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Naive Bayes, Gaussian discriminants, KNN and kernels](ml-generative-neighbors.md) · [Next → — PCA, clustering, EM/GMM, t-SNE and UMAP](ml-unsupervised.md)
+<!-- /trainee-navigation -->

@@ -1,5 +1,9 @@
 # Detection, segmentation, OCR and the retained paper families
 
+<!-- trainee-navigation -->
+[← Previous — Deep learning intuition: find the bottleneck](dl-intuition.md) · [Next → — Self-supervision, contrastive learning, DINO and transferable embeddings](dl-self-supervision.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A classifier can report that an image contains a car. A detector also reports where individual cars are. That extra requirement introduces candidate locations, box coordinates, training assignments and decisions about repeated predictions. Following one image through those stages makes it possible to compare architectures and diagnose misses.
@@ -163,3 +167,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://medium.com/analytics-vidhya/image-classification-vs-object-detection-vs-image-segmentation-f36db85fe81](https://medium.com/analytics-vidhya/image-classification-vs-object-detection-vs-image-segmentation-f36db85fe81)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Deep learning intuition: find the bottleneck](dl-intuition.md) · [Next → — Self-supervision, contrastive learning, DINO and transferable embeddings](dl-self-supervision.md)
+<!-- /trainee-navigation -->

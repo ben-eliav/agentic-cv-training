@@ -1,5 +1,9 @@
 # Learning paradigms, probability, estimation and linear models
 
+<!-- trainee-navigation -->
+[← Previous — Machine Learning course videos and reading](ml.md) · [Next → — Bias, variance, dataset shift and trustworthy validation](ml-bias-validation.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Suppose you want to estimate the selling price of an apartment. You have records of apartments that already sold, including their size, neighbourhood and selling price. For the next apartment you know its size and neighbourhood, and you want to estimate a price you have yet to observe. The earlier sales give you examples of the relationship you want to learn.
@@ -241,3 +245,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://www.ibm.com/think/topics/machine-learning-types](https://www.ibm.com/think/topics/machine-learning-types)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Machine Learning course videos and reading](ml.md) · [Next → — Bias, variance, dataset shift and trustworthy validation](ml-bias-validation.md)
+<!-- /trainee-navigation -->

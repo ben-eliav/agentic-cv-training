@@ -1,5 +1,9 @@
 # Original shape-rendering exercise
 
+<!-- trainee-navigation -->
+[← Previous — Development in a research monorepo](../lessons/01-development.md) · [Next → — Stage 1 · Draw pandas with Python](../../labs/research/01-python-manual.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Manual Shape Rendering](../../labs/research/00-python-manual.md).
@@ -574,3 +578,7 @@ The fractal definition should be consistent with any other complex shape
 <Panda />
 
 </Scene>
+
+<!-- trainee-navigation -->
+[← Previous — Development in a research monorepo](../lessons/01-development.md) · [Next → — Stage 1 · Draw pandas with Python](../../labs/research/01-python-manual.md)
+<!-- /trainee-navigation -->

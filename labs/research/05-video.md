@@ -1,6 +1,10 @@
 # Answer three questions about a ten-second clip
 
-[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/06-video.md) · Previous: [Cloud segmentation](04-clouds.md) · Next: [RabbitMQ/SAM3](05b-rabbitmq-sam3-detector.md)
+<!-- trainee-navigation -->
+[← Previous — Video representations and consumer questions](../../docs/lessons/06-video.md) · [Next → — Label a video batch with SAM3, then train one detector](05b-rabbitmq-sam3-detector.md)
+<!-- /trainee-navigation -->
+
+[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/06-video.md)
 
 ## Start here
 
@@ -48,3 +52,7 @@ the mentor supplies the next part of the product request.
 Also complete [the required RabbitMQ/SAM3 detector pipeline](05b-rabbitmq-sam3-detector.md)
 before handover. Its initial 24-hour allocation is separate; it does not replace this clip-level
 scene-understanding task. It trains one RT-DETR or YOLO detector, not both.
+
+<!-- trainee-navigation -->
+[← Previous — Video representations and consumer questions](../../docs/lessons/06-video.md) · [Next → — Label a video batch with SAM3, then train one detector](05b-rabbitmq-sam3-detector.md)
+<!-- /trainee-navigation -->

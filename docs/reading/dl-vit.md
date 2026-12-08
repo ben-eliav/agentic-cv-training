@@ -1,5 +1,9 @@
 # Vision Transformers: from image patches to features
 
+<!-- trainee-navigation -->
+[← Previous — The Transformer: from translation to self-attention](dl-attention.md) · [Next → — Classification heads on CNN and Transformer embeddings](dl-classification-head.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A Transformer encoder reads a sequence of vectors. An image is a grid of pixels. The key move in *An Image is Worth 16×16 Words* is to turn that grid into a manageable sequence while retaining enough information about where each piece came from. Start with a road image that contains a tiny car and follow it through the model.
@@ -84,3 +88,7 @@ The grid changes from 14 × 14 to 28 × 28, so there are 784 patch tokens plus t
 </details>
 
 Primary source: [Dosovitskiy et al., An Image is Worth 16×16 Words](https://arxiv.org/abs/2010.11929), especially sections 3.1–3.2 and the pretraining-scale experiments. For the text architecture it adapts, see [the original Transformer walkthrough](dl-attention.md#original-transformer).
+
+<!-- trainee-navigation -->
+[← Previous — The Transformer: from translation to self-attention](dl-attention.md) · [Next → — Classification heads on CNN and Transformer embeddings](dl-classification-head.md)
+<!-- /trainee-navigation -->

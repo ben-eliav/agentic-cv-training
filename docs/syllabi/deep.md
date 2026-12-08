@@ -1,5 +1,9 @@
 # 4 · Deep learning, open models and video
 
+<!-- trainee-navigation -->
+[← Previous — Evaluate a change and train two small classical models](../../labs/research/03-evaluation-ml.md) · [Next → — Deep Learning course videos and reading](../reading/deep.md)
+<!-- /trainee-navigation -->
+
 [Training index](../TRAINING_INDEX.md)
 
 Follow an image or video through a neural network and see what the model learns.
@@ -45,3 +49,7 @@ Retained Stanford CS231n 2025 selection: lectures 1–16. Keep 11 and 13–15 at
 Session 1: tensors, gradients, CNNs, attention and a checkpoint-to-consumer trace. Session 2: representations, detection/video, open-model failures and project choices. Retain generative/3D/distributed theory as selected mentor discussion; final handover has its own verified demonstration.
 
 The mentor continues using the existing theory questions. Understanding is assessed, not reading completion.
+
+<!-- trainee-navigation -->
+[← Previous — Evaluate a change and train two small classical models](../../labs/research/03-evaluation-ml.md) · [Next → — Deep Learning course videos and reading](../reading/deep.md)
+<!-- /trainee-navigation -->

@@ -1,5 +1,9 @@
 # Start here
 
+<!-- trainee-navigation -->
+[← Previous — Remote Sensing and Computer Vision Onboarding](../../README.md) · [Next → — Training index](../TRAINING_INDEX.md)
+<!-- /trainee-navigation -->
+
 Welcome to our team! So glad to have you here with us, there are a few things we need you to
 know and know how to do before you will start helping us beat all the bad guys and save
 humanity.
@@ -79,3 +83,7 @@ explain in your own words and a question you'd like to work through together. Th
 you almost left out of the demo? Bring it along. Try a fresh input and reopen anything you
 saved before you share it. The [mentor session guide](../mentor/READING_AND_SESSIONS.md#two-conversations-for-each-part)
 explains what you'll cover.
+
+<!-- trainee-navigation -->
+[← Previous — Remote Sensing and Computer Vision Onboarding](../../README.md) · [Next → — Training index](../TRAINING_INDEX.md)
+<!-- /trainee-navigation -->

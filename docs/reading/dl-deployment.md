@@ -1,5 +1,9 @@
 # Transfer learning, LoRA, quantization, compilation and parallel execution
 
+<!-- trainee-navigation -->
+[← Previous — Vector search, quantization, RAG and retrieval evaluation](dl-retrieval.md) · [Next → — Training and inference fundamentals](../lessons/04-torch.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Companion lab: [Operational handover](../../labs/research/06-handover.md).
@@ -157,3 +161,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://www.ultralytics.com/glossary/inference-latency](https://www.ultralytics.com/glossary/inference-latency)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Vector search, quantization, RAG and retrieval evaluation](dl-retrieval.md) · [Next → — Training and inference fundamentals](../lessons/04-torch.md)
+<!-- /trainee-navigation -->

@@ -1,5 +1,9 @@
 # Writing good code
 
+<!-- trainee-navigation -->
+[← Previous — NumPy, Pandas, data contracts and visual exploration](arrays-data.md) · [Next → — Types, decorators, concurrency and interactive experiments](python-tools.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A teammate reviewing a change should be able to predict what the code does, find where a rule belongs, and check that changing it preserves the rest of the behavior. The same applies to a coding agent working with a limited slice of the repository. Start with names and contracts, then use tests and automated checks to verify the behavior that matters.
@@ -278,3 +282,7 @@ For the box example, give the implementer both coordinate conventions and the ex
 Correctness, simplicity, maintainability, testability and sound architecture are outcomes to verify. In test-driven development (TDD), you write a failing test for a small behavior, make it pass, then improve the design while tests stay green. Martin allows an agent flexibility in when it writes those tests as long as the delivered behavior and checks meet expectations.
 
 Faster implementation makes it cheaper to try a small change and revise it after feedback. Humans still decide what the software should do, where module boundaries belong and which trade-offs to accept. For example, a human defines which coordinate convention the renderer promises callers. An agent can then implement and test the conversion in a focused change. Junior developers build that judgment by writing, debugging and reviewing code themselves. [Manual Python capstone](../../labs/research/01-python-manual.md)
+
+<!-- trainee-navigation -->
+[← Previous — NumPy, Pandas, data contracts and visual exploration](arrays-data.md) · [Next → — Types, decorators, concurrency and interactive experiments](python-tools.md)
+<!-- /trainee-navigation -->

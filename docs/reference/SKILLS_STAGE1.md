@@ -1,5 +1,9 @@
 # Stage 1 · Practice the Matt Pocock skills
 
+<!-- trainee-navigation -->
+[← Previous — Stage 1 · Draw pandas with Python](../../labs/research/01-python-manual.md) · [Next → — Add polygons and oriented boxes to the labeling application](../../labs/research/01-polygons.md)
+<!-- /trainee-navigation -->
+
 The required collection is **Matt Pocock's engineering/productivity skills**.
 A skill supplies instructions, not tools, permissions, dependencies or proof that code works.
 
@@ -98,3 +102,7 @@ is unclear. Explain why one of these would help your actual task.
 
 The course specifies installation and verification; it does not claim the collection is installed
 or activated in the team's internal client.
+
+<!-- trainee-navigation -->
+[← Previous — Stage 1 · Draw pandas with Python](../../labs/research/01-python-manual.md) · [Next → — Add polygons and oriented boxes to the labeling application](../../labs/research/01-polygons.md)
+<!-- /trainee-navigation -->

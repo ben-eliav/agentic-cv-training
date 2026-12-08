@@ -1,5 +1,9 @@
 # Development in a research monorepo
 
+<!-- trainee-navigation -->
+[← Previous — Guided setup in the internal network](../setup/GETTING_STARTED_INTERNAL.md) · [Next → — Original shape-rendering exercise](../reading/legacy-shape-rendering.md)
+<!-- /trainee-navigation -->
+
 [Development syllabus](../syllabi/development.md) · [Workspace setup](../../labs/research/00-installations.md) · [Manual Python](../../labs/research/01-python-manual.md) · [Labeling](../../labs/research/01-polygons.md) · [First SAM2 service](../../labs/research/01b-sam2-service.md)
 
 This short lesson supplements that route; reading completion is optional when understanding is demonstrated.
@@ -53,3 +57,7 @@ Start with Robert “Uncle Bob” Martin's Clean Code videos,
 
 Ask someone to skim a function and tell you what it does. If you have to explain three unrelated
 jobs before they can follow it, see if you can split it or give it a better name.
+
+<!-- trainee-navigation -->
+[← Previous — Guided setup in the internal network](../setup/GETTING_STARTED_INTERNAL.md) · [Next → — Original shape-rendering exercise](../reading/legacy-shape-rendering.md)
+<!-- /trainee-navigation -->

@@ -1,5 +1,9 @@
 # Naive Bayes, Gaussian discriminants, KNN and kernels
 
+<!-- trainee-navigation -->
+[← Previous — Classification, detection, regression, ranking and selective prediction](ml-metrics.md) · [Next → — Trees, forests, AdaBoost, gradient boosting and model combination](ml-trees-ensembles.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 Suppose a vehicle record contains a measured size and a few shape features, and we want to assign it a class. We could model what measurements each class tends to produce, look up nearby labelled examples or learn a boundary between classes. These approaches answer the same prediction question using different information from the training data. Review features, labels and fitting in the foundations chapter if those terms are new. [ML foundations](ml-foundations.md)
@@ -197,3 +201,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://sebastianraschka.com/pdf/lecture-notes/stat479fs18/02_knn_notes.pdf](https://sebastianraschka.com/pdf/lecture-notes/stat479fs18/02_knn_notes.pdf)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Classification, detection, regression, ranking and selective prediction](ml-metrics.md) · [Next → — Trees, forests, AdaBoost, gradient boosting and model combination](ml-trees-ensembles.md)
+<!-- /trainee-navigation -->

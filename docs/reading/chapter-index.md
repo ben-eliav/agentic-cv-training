@@ -2,6 +2,10 @@
 
 # Chapter index
 
+<!-- trainee-navigation -->
+[← Previous — Practical work and exercise index](../training/EXERCISE_INDEX.md) · [Next → — Stage 0 · Set up your workspace](../../labs/research/00-installations.md)
+<!-- /trainee-navigation -->
+
 [Source coverage](sources.md)
 
 Find the chapter for the topic you're studying. Each section follows its syllabus. For
@@ -66,3 +70,7 @@ assignments and course videos, see the [training index](../TRAINING_INDEX.md).
 
 Try the [offline playgrounds](../playgrounds/README.md) for code design, image
 filters, decision boundaries and attention.
+
+<!-- trainee-navigation -->
+[← Previous — Practical work and exercise index](../training/EXERCISE_INDEX.md) · [Next → — Stage 0 · Set up your workspace](../../labs/research/00-installations.md)
+<!-- /trainee-navigation -->

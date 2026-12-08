@@ -1,6 +1,10 @@
 # Label a video batch with SAM3, then train one detector
 
-[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/04-torch.md) · Previous: [Ordinary-camera video](05-video.md) · Next: [Operational handover](06-handover.md)
+<!-- trainee-navigation -->
+[← Previous — Answer three questions about a ten-second clip](05-video.md) · [Next → — Hand over a reproducible video inference path](06-handover.md)
+<!-- /trainee-navigation -->
+
+[Deep Learning syllabus](../../docs/syllabi/deep.md) · [Companion lesson](../../docs/lessons/04-torch.md)
 
 ## Start here
 
@@ -94,3 +98,7 @@ submit/status/resume/export/train/predict, with sanitized evidence. Demonstrate:
 Explain acknowledgement, redelivery, prefetch/backpressure and dead-letter handling.
 If prerequisites are missing, mark the exercise BLOCKED with an owner. Mocks do not replace
 the required pipeline, and the repository's synthetic baseline does not implement it.
+
+<!-- trainee-navigation -->
+[← Previous — Answer three questions about a ten-second clip](05-video.md) · [Next → — Hand over a reproducible video inference path](06-handover.md)
+<!-- /trainee-navigation -->

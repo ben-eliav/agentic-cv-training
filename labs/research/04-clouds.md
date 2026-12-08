@@ -1,5 +1,9 @@
 # Cloud segmentation research project
 
+<!-- trainee-navigation -->
+[← Previous — Cloud segmentation as an operational decision](../../docs/lessons/05-clouds.md) · [Next → — Embeddings, VLMs and open-vocabulary detection](../../docs/lessons/07-open-models.md)
+<!-- /trainee-navigation -->
+
 An object detector spends time processing parts of satellite images it cannot see through.
 Design a cloud segmentation system that helps decide where the detector should run. Start a new
 project from scratch. Your main deliverable is a research proposal you present to the team.
@@ -67,3 +71,7 @@ training time.
 [Cloud concepts](../../docs/lessons/05-clouds.md) ·
 [Segmentation heads](../../docs/reading/dl-segmentation-head.md) ·
 [Data acquisition](../../docs/DATASETS.md#cloud-segmentation)
+
+<!-- trainee-navigation -->
+[← Previous — Cloud segmentation as an operational decision](../../docs/lessons/05-clouds.md) · [Next → — Embeddings, VLMs and open-vocabulary detection](../../docs/lessons/07-open-models.md)
+<!-- /trainee-navigation -->

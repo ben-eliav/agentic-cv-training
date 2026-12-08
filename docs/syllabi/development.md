@@ -1,5 +1,9 @@
 # 1 · Development
 
+<!-- trainee-navigation -->
+[← Previous — Stage 0 · Set up your workspace](../../labs/research/00-installations.md) · [Next → — Development course videos and reading](../reading/development.md)
+<!-- /trainee-navigation -->
+
 [Training index](../TRAINING_INDEX.md)
 
 Start by writing Python a teammate can read and change. Then use the same ideas to add a new
@@ -39,3 +43,7 @@ See [course videos](../reading/development.md#videos-and-course-selection).
 Session 1: brief foundations check, then manual code review and an unseen input. Session 2: service/data boundaries, state and failure recovery; later agent/skill use after the manual boundary. The mentor may ask theory questions throughout.
 
 The mentor continues using the existing theory questions. Understanding is assessed, not reading completion.
+
+<!-- trainee-navigation -->
+[← Previous — Stage 0 · Set up your workspace](../../labs/research/00-installations.md) · [Next → — Development course videos and reading](../reading/development.md)
+<!-- /trainee-navigation -->

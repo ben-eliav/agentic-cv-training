@@ -1,5 +1,9 @@
 # Self-supervision, contrastive learning, DINO and transferable embeddings
 
+<!-- trainee-navigation -->
+[← Previous — Detection, segmentation, OCR and the retained paper families](dl-detection.md) · [Next → — Autoencoders, VAEs, ELBO, GANs and diffusion](dl-generative.md)
+<!-- /trainee-navigation -->
+
 [Chapter index](chapter-index.md) · [Source coverage](sources.md)
 
 A collection of images can be useful even if nobody has labelled which objects appear in each image. The images themselves supply relationships, such as two crops of the same photo. A learning objective can use those relationships to train a representation that will later be tested on a task with its own labels.
@@ -157,3 +161,7 @@ Original teaching text covering the cited topics, not a verbatim mirror. These r
 - [https://lilianweng.github.io/posts/2021-05-31-contrastive/#moco--moco-v2](https://lilianweng.github.io/posts/2021-05-31-contrastive/#moco--moco-v2)
 
 </details>
+
+<!-- trainee-navigation -->
+[← Previous — Detection, segmentation, OCR and the retained paper families](dl-detection.md) · [Next → — Autoencoders, VAEs, ELBO, GANs and diffusion](dl-generative.md)
+<!-- /trainee-navigation -->
